@@ -1,0 +1,12 @@
+# Add your monthly trivia PDFs here. The page lists them newest first.
+# Replace collections: [] with entries using this format:
+#
+# collections:
+#   - title: "December 2026 — Trivia notes"
+#     date: "2026-12-01"
+#     url: "PASTE YOUR DROPBOX SHARED LINK HERE"
+#     description: "A few favourite questions from this month."
+#
+# Use a full date in quotes (YYYY-MM-DD); only the month and year are displayed.
+# Add another list entry for each PDF. Description is optional.
+collections: []

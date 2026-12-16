@@ -1,0 +1,47 @@
+<div class="misc-quiz" id="misc-trivia-quiz" data-questions="{{ site.data.trivia | jsonify | escape }}">
+  <p class="misc-quiz__notice" data-quiz-notice role="status" hidden></p>
+
+  <div data-quiz-chooser>
+    <h3 class="misc-quiz__heading" data-quiz-chooser-title tabindex="-1">Choose your quiz</h3>
+    <p class="misc-quiz__intro">How many questions are you up for?</p>
+    <div class="misc-quiz__lengths">
+      <button class="misc-quiz__length" type="button" data-quiz-start="10" disabled>
+        <strong>10 questions</strong><span>A quick round</span><span class="misc-quiz__length-arrow" aria-hidden="true">→</span>
+      </button>
+      <button class="misc-quiz__length" type="button" data-quiz-start="20" disabled>
+        <strong>20 questions</strong><span>A longer challenge</span><span class="misc-quiz__length-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+    <p class="misc-quiz__small">A fresh random selection each round. No timer—take your time.</p>
+  </div>
+
+  <div data-quiz-game hidden>
+    <div class="misc-quiz__meta">
+      <p class="misc-quiz__progress-text" data-quiz-progress-text></p>
+      <span class="misc-quiz__category" data-quiz-category></span>
+    </div>
+    <progress class="misc-quiz__progress" data-quiz-progress value="0" max="10" aria-label="Questions answered"></progress>
+    <h3 class="misc-quiz__question" data-quiz-question tabindex="-1"></h3>
+    <div class="misc-quiz__options" data-quiz-options role="group" aria-label="Answer choices"></div>
+    <p class="misc-quiz__feedback" data-quiz-feedback role="status" aria-live="polite" aria-atomic="true"></p>
+    <div class="misc-quiz__footer">
+      <span class="misc-quiz__score" data-quiz-score></span>
+      <button class="misc-quiz__button misc-quiz__button--primary" type="button" data-quiz-next disabled>Next question →</button>
+    </div>
+    <button class="misc-quiz__text-button" type="button" data-quiz-change>Change quiz length</button>
+  </div>
+
+  <div class="misc-quiz__results" data-quiz-results hidden>
+    <h3 class="misc-quiz__heading" data-quiz-results-title tabindex="-1">Round complete!</h3>
+    <p class="misc-quiz__final-score" data-quiz-final-score></p>
+    <p class="misc-quiz__result-stats" data-quiz-result-stats></p>
+    <p class="misc-quiz__result-message" data-quiz-result-message></p>
+    <div class="misc-quiz__result-buttons">
+      <button class="misc-quiz__button misc-quiz__button--primary" type="button" data-quiz-restart>Try again →</button>
+      <button class="misc-quiz__button" type="button" data-quiz-change>Choose quiz length</button>
+    </div>
+    <p class="misc-quiz__small">Thanks for playing! You’ll find my question collections below.</p>
+  </div>
+
+  <noscript><p>Enable JavaScript to play the quiz. You can still explore the PDF collections below.</p></noscript>
+</div>
