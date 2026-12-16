@@ -5,13 +5,13 @@ topics:
     short: OT
     title: Optimal Transport
     intro: >-
-      A brief introduction to this topic is coming soon.
+      WIP
 
   - id: mean-field-langevin-dynamics
     short: MFLD
     title: Mean-field Langevin Dynamics
     intro: >-
-      A brief introduction to this topic is coming soon.
+      WIP
 
 # Add your publications in the order you want them displayed (newest first).
 # Replace the empty list below with entries like the example in RESEARCH-SETUP.txt.
