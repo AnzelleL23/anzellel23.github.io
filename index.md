@@ -15,9 +15,12 @@ In my free time, I enjoy going to the gym, scuba diving, and attending pub quizz
 
 Feel free to reach out via the links on the left for collaborations or discussions!
 
+--- 
+
 ## Publications
 
 WIP
 
+--- 
 
 {% include trivia.html %}
