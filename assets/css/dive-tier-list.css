@@ -42,3 +42,29 @@
   .dive-tiers__site { font-size: .72rem; }
   .dive-tiers__country { font-size: .64rem; }
 }
+
+
+.dive-tiers__sites {
+  min-height: 66px;
+  padding: 6px 10px;
+  gap: 8px;
+}
+
+.dive-tiers__card {
+  min-height: 54px;
+  height: 54px;
+  aspect-ratio: auto;
+  padding: 4px 6px;
+  gap: 2px;
+}
+
+.dive-tiers__site {
+  font-size: 0.72rem;
+  line-height: 1.2;
+}
+
+.dive-tiers__country {
+  font-size: 0.64rem;
+  line-height: 1.2;
+  -webkit-line-clamp: 1;
+}
