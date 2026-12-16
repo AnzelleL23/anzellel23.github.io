@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------
+# Site settings  (edit the values below, leave the keys alone)
+# ---------------------------------------------------------------
+title: "Anzelle's Webpage"
+description: Personal website of Anzelle Lee
+
+# IMPORTANT for GitHub Pages:
+#   * Test repo called "site-test"  -> baseurl: "/site-test"
+#   * Final repo "USERNAME.github.io" -> baseurl: ""
+url: "https://AnzelleL23.github.io"
+baseurl: ""
+
+# ---------------------------------------------------------------
+# Homepage sidebar. Delete a line (or leave it empty) to hide it.
+# ---------------------------------------------------------------
+profile:
+  name: Anzelle Lee
+  tagline: PhD Student
+  photo: ""                        # e.g. /assets/img/profile.jpg  (empty = placeholder)
+  location: Singapore
+  affiliation: A*STAR, NUS
+  email: anzellelee@u.nus.edu
+  github: AnzelleL23    # just the username
+  linkedin: anzelle-lee-722508207    # just the part after linkedin.com/in/
+
+# ---------------------------------------------------------------
+# Top tabs, in order
+# ---------------------------------------------------------------
+nav:
+  - title: CV
+    url: /cv/
+  - title: Research
+    url: /research/
+  - title: Blog
+    url: /blog/
+  - title: Misc
+    url: /misc/
+
+# ---------------------------------------------------------------
+# Build settings
+# ---------------------------------------------------------------
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

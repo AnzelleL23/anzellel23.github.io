@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 592 592">
+  <!-- Woozy face favicon, drawn from scratch -->
+  <circle cx="296" cy="292" r="290" fill="#FDC453"/>
+  <g fill="none" stroke="#573D1E" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <!-- eyebrows -->
+    <path d="M102 158 Q 178 156 218 98"/>
+    <path d="M400 122 C 446 138, 480 178, 490 224"/>
+    <!-- wavy mouth -->
+    <path d="M152 411 C 175 442, 207 452, 238 430 C 268 408, 292 396, 322 416 C 352 436, 378 466, 412 441 C 442 418, 456 386, 458 358"/>
+  </g>
+  <!-- eyes -->
+  <g fill="#573D1E">
+    <ellipse cx="207" cy="237" rx="43" ry="57" transform="rotate(-8 207 237)"/>
+    <ellipse cx="383" cy="253" rx="50" ry="67" transform="rotate(-12 383 253)"/>
+  </g>
+</svg>

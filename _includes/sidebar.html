@@ -1,0 +1,31 @@
+{% assign p = site.profile %}
+<aside class="sidebar">
+  {% if p.photo and p.photo != "" %}
+    <img class="profile-photo" src="{{ p.photo | relative_url }}" alt="Photo of {{ p.name }}">
+  {% else %}
+    <div class="profile-photo placeholder" role="img" aria-label="Profile photo placeholder">
+      <i class="fa-solid fa-user" aria-hidden="true"></i>
+    </div>
+  {% endif %}
+
+  <h1 class="profile-name">{{ p.name }}</h1>
+  <p class="profile-title">{{ p.tagline }}</p>
+
+  <ul class="profile-links">
+    {% if p.location and p.location != "" %}
+      <li><span class="icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span><span>{{ p.location }}</span></li>
+    {% endif %}
+    {% if p.affiliation and p.affiliation != "" %}
+      <li><span class="icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><span>{{ p.affiliation }}</span></li>
+    {% endif %}
+    {% if p.email and p.email != "" %}
+      <li><span class="icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span><a href="mailto:{{ p.email }}">Email</a></li>
+    {% endif %}
+    {% if p.github and p.github != "" %}
+      <li><span class="icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span><a href="https://github.com/{{ p.github }}" target="_blank" rel="noopener">GitHub</a></li>
+    {% endif %}
+    {% if p.linkedin and p.linkedin != "" %}
+      <li><span class="icon icon-linkedin"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></span><a href="https://www.linkedin.com/in/{{ p.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>
+    {% endif %}
+  </ul>
+</aside>

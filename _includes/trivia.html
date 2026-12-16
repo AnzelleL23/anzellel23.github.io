@@ -1,0 +1,31 @@
+<link rel="stylesheet" href="{{ '/assets/css/trivia.css' | relative_url }}">
+
+<section class="trivia-break" id="trivia-break" aria-labelledby="trivia-title"
+  data-questions="{{ site.data.trivia | jsonify | escape }}">
+  <div class="trivia-break__header">
+    <h2 id="trivia-title">Trivia break</h2>
+    <span class="trivia-break__category" data-trivia-category></span>
+  </div>
+  <p class="trivia-break__intro" data-trivia-intro>One of my favourite things to do is learning trivia! Here are 5 questions, let's see how well you do!</p>
+  <div data-trivia-game hidden>
+    <p class="trivia-break__progress" data-trivia-progress></p>
+    <p class="trivia-break__question" data-trivia-question tabindex="-1"></p>
+    <div class="trivia-break__options" data-trivia-options role="group" aria-label="Answer choices"></div>
+    <p class="trivia-break__feedback" data-trivia-feedback role="status" aria-live="polite" aria-atomic="true"></p>
+    <div class="trivia-break__footer">
+      <span class="trivia-break__score" data-trivia-score></span>
+      <button class="trivia-break__next" type="button" data-trivia-next disabled>Next question →</button>
+    </div>
+  </div>
+  <div class="trivia-break__results" data-trivia-results hidden>
+    <h3 data-trivia-results-title tabindex="-1">Round complete!</h3>
+    <p class="trivia-break__final-score" data-trivia-final-score></p>
+    <p data-trivia-result-message></p>
+    <p class="trivia-break__hint" data-trivia-replay-hint>Thank you for indulging my trivia habit! There's a lot more over on <a href="{{ '/misc/' | relative_url }}">Misc</a>! Alternatively, try again to get a higher score!</p>
+    <button class="trivia-break__restart" type="button" data-trivia-restart>Try again →</button>
+  </div>
+  <noscript><p>Turn on JavaScript to play a quick round of trivia.</p></noscript>
+  <p class="trivia-break__more" data-trivia-more>Want more trivia? Head to the <a href="{{ '/misc/' | relative_url }}">Misc page!</a></p>
+</section>
+
+<script src="{{ '/assets/js/trivia.js' | relative_url }}" defer></script>
