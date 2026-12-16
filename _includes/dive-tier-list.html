@@ -1,0 +1,26 @@
+<section class="dive-tiers" aria-labelledby="dive-tiers-title">
+  <h3 id="dive-tiers-title">Dive site tier list</h3>
+  <p class="dive-tiers__intro">My personal rankings, from S to F.</p>
+
+  <ol class="dive-tiers__board" aria-label="Dive site rankings, highest tier first">
+    {% for tier in site.data.dive_tiers.tiers %}
+    <li class="dive-tiers__row">
+      <span class="dive-tiers__label dive-tiers__label--{{ tier.label | downcase | escape }}">
+        {{ tier.label | escape }}<span class="dive-tiers__sr-only"> tier</span>
+      </span>
+      <ul class="dive-tiers__sites" aria-label="{{ tier.label | escape }} tier dive sites">
+        {% if tier.sites and tier.sites.size > 0 %}
+          {% for entry in tier.sites %}
+          <li class="dive-tiers__card" title="{{ entry.site | escape }}{% if entry.country %} — {{ entry.country | escape }}{% endif %}">
+            <span class="dive-tiers__site">{{ entry.site | escape }}</span>
+            {% if entry.country %}<span class="dive-tiers__country">{{ entry.country | escape }}</span>{% endif %}
+          </li>
+          {% endfor %}
+        {% else %}
+          <li class="dive-tiers__card dive-tiers__card--empty">Not ranked yet</li>
+        {% endif %}
+      </ul>
+    </li>
+    {% endfor %}
+  </ol>
+</section>

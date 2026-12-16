@@ -1,0 +1,44 @@
+.dive-tiers {
+  --tier-outline: #d8e9ed;
+  --tier-card-bg: #f7fafb;
+  --tier-card-size: 100px;
+  margin-top: 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid var(--tier-outline);
+  border-radius: 14px;
+  background: var(--bg, #fff);
+  color: var(--fg, #2b2f36);
+}
+[data-theme="dark"] .dive-tiers {
+  --tier-outline: #31454e;
+  --tier-card-bg: #1e2c33;
+}
+.dive-tiers > h3 { margin: 0 0 .35rem; font-size: 1.08rem; line-height: 1.4; }
+.dive-tiers__intro { margin: 0 0 1rem; color: var(--muted, #6b7280); font-size: .8rem; line-height: 1.7; }
+.dive-tiers__board { margin: 0; padding: 0; list-style: none; border: 1px solid var(--tier-outline); border-radius: 9px; overflow: hidden; }
+.dive-tiers__row { display: grid; grid-template-columns: 62px minmax(0, 1fr); margin: 0; padding: 0; }
+.dive-tiers__row + .dive-tiers__row { border-top: 1px solid var(--tier-outline); }
+.dive-tiers__label { display: grid; place-items: center; min-width: 0; padding: .5rem; border-right: 1px solid var(--tier-outline); background: #e3e8ed; color: #26313c; font-size: 1.35rem; font-weight: 750; line-height: 1.2; }
+.dive-tiers__label--s { background: #f1a5a5; }
+.dive-tiers__label--a { background: #f5bf96; }
+.dive-tiers__label--b { background: #f4db91; }
+.dive-tiers__label--c { background: #c3dfa3; }
+.dive-tiers__label--d { background: #a9dcd5; }
+.dive-tiers__label--e { background: #afcfee; }
+.dive-tiers__label--f { background: #cdbdeb; }
+.dive-tiers__sites { display: flex; flex-wrap: wrap; align-items: flex-start; align-content: flex-start; gap: .65rem; min-width: 0; min-height: calc(var(--tier-card-size) + 1.5rem); margin: 0; padding: .75rem; list-style: none; }
+.dive-tiers__card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35rem; flex: 0 0 var(--tier-card-size); width: var(--tier-card-size); min-height: var(--tier-card-size); aspect-ratio: 1; box-sizing: border-box; margin: 0; padding: .6rem; border: 1px solid var(--tier-outline); border-radius: 3px; background: var(--tier-card-bg); text-align: center; overflow-wrap: anywhere; }
+.dive-tiers__site { display: block; max-width: 100%; font-size: .76rem; font-weight: 600; line-height: 1.35; }
+.dive-tiers__country { display: block; max-width: 100%; color: var(--muted, #6b7280); font-size: .68rem; line-height: 1.4; }
+.dive-tiers__site, .dive-tiers__country { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.dive-tiers__card--empty { border-style: dashed; background: transparent; color: var(--muted, #6b7280); font-size: .71rem; line-height: 1.5; }
+.dive-tiers__sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 520px) {
+  .dive-tiers { --tier-card-size: 88px; padding: .95rem; }
+  .dive-tiers__row { grid-template-columns: 45px minmax(0, 1fr); }
+  .dive-tiers__label { font-size: 1.1rem; }
+  .dive-tiers__sites { gap: .5rem; padding: .6rem; min-height: calc(var(--tier-card-size) + 1.2rem); }
+  .dive-tiers__card { padding: .45rem; }
+  .dive-tiers__site { font-size: .72rem; }
+  .dive-tiers__country { font-size: .64rem; }
+}

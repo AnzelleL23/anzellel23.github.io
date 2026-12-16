@@ -1,0 +1,39 @@
+# DIVE SITE TIER LIST
+# Add sites beneath the tier you want, using site and country only.
+# Keep each tier label in quotes and use spaces rather than tabs.
+# The order of tiers and sites below is the order shown on the page.
+
+tiers:
+  - label: "S"
+    sites: []
+
+  - label: "A"
+    sites: []
+
+  - label: "B"
+    sites: []
+
+  - label: "C"
+    sites: []
+
+  - label: "D"
+    sites: []
+
+  - label: "E"
+    sites: []
+
+  - label: "F"
+    sites: []
+
+# EXAMPLE: replace sites: [] in ONE tier with a list like this:
+#
+#   - label: "S"
+#     sites:
+#       - site: "Your favourite dive site"
+#         country: "Country name"
+#       - site: "Another dive site"
+#         country: "Another country"
+#
+# To change a site's tier, move its site/country pair to the other tier.
+# Each site/country pair becomes one square card. No coordinates are needed.
+# Remove a complete label/sites block if you do not use that tier.
