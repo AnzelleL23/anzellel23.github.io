@@ -1,87 +1,437 @@
 # Add questions here. Each id must be unique.
 # The answer must exactly match one of the options (including capitalisation).
-# Keep text inside quotes; use double quotes if your text contains an apostrophe.
 
-- id: ocean
+# GEOGRAPHY
+- id: geo_ocean
   category: Geography
   question: "Which is the largest ocean on Earth?"
   options: ["Atlantic", "Indian", "Pacific", "Arctic"]
   answer: "Pacific"
   explanation: "The Pacific is the largest and deepest ocean."
+  
+- id: geo_canberra
+  category: Geography
+  question: "What is the capital of Australia?"
+  options: ["Sydney", "Melbourne", "Canberra", "Perth"]
+  answer: "Canberra"
+  explanation: "Might be a tricky question, but Canberra is actually the national capital."
 
-- id: prime
-  category: Science
-  question: "What is the only even prime number?"
-  options: ["0", "2", "4", "6"]
-  answer: "2"
-  explanation: "Every other positive even number is divisible by 2 and is greater than 2."
+- id: geo_ceylon
+  category: Geography
+  question: "Which country was formerly known as Ceylon?"
+  options: ["Sri Lanka", "Myanmar", "Cambodia", "Nepal"]
+  answer: "Sri Lanka"
+  explanation: "Ceylon became Sri Lanka in 1972. The older name is still associated with its tea."
 
-- id: planet
-  category: Science
-  question: "Which planet is known as the Red Planet?"
-  options: ["Venus", "Mars", "Jupiter", "Mercury"]
-  answer: "Mars"
-  explanation: "Iron oxide on its surface gives Mars its reddish appearance."
+- id: geo_budapest_river
+  category: Geography
+  question: "Which river flows through Budapest?"
+  options: ["Rhine", "Seine", "Danube", "Thames"]
+  answer: "Danube"
+  explanation: "The Danube separates Buda and Pest, the two historic parts of the city."
 
-- id: gold
-  category: Science
-  question: "What is the chemical symbol for gold?"
-  options: ["Ag", "Au", "Fe", "Cu"]
-  answer: "Au"
-  explanation: "Au comes from the Latin word aurum. Ag is silver."
+- id: geo_gibraltar
+  category: Geography
+  question: "Which strait separates southern Spain from northern Morocco?"
+  options: ["Strait of Malacca", "Strait of Gibraltar", "Strait of Hormuz", "Bering Strait"]
+  answer: "Strait of Gibraltar"
+  explanation: "The strait connects the Atlantic Ocean with the Mediterranean Sea."
 
-- id: chess
-  category: Leisure
-  question: "Which chess piece moves in an L shape?"
-  options: ["Bishop", "Rook", "Knight", "Queen"]
-  answer: "Knight"
-  explanation: "A knight moves two squares in one direction and one perpendicular to it."
+- id: geo_lesotho
+  category: Geography
+  question: "Which country completely surrounds Lesotho?"
+  options: ["Kenya", "Namibia", "South Africa", "Botswana"]
+  answer: "South Africa"
+  explanation: "Lesotho is an enclave: a country entirely surrounded by another country."
 
-- id: scuba
-  category: Leisure
-  question: "What does the U in SCUBA stand for?"
-  options: ["Universal", "Underwater", "Unit", "Unassisted"]
-  answer: "Underwater"
-  explanation: "SCUBA stands for Self-Contained Underwater Breathing Apparatus."
+- id: geo_pyrenees
+  category: Geography
+  question: "Which mountain range forms much of the natural border between France and Spain?"
+  options: ["Alps", "Andes", "Carpathians", "Pyrenees"]
+  answer: "Pyrenees"
+  explanation: "The small country of Andorra is also located in the Pyrenees."
 
-- id: triangle
-  category: Science
-  question: "In Euclidean geometry, what is the sum of a triangle's interior angles?"
-  options: ["90 degrees", "180 degrees", "270 degrees", "360 degrees"]
-  answer: "180 degrees"
-  explanation: "The Euclidean qualification matters: triangles on a sphere can have a larger sum!"
+- id: geo_greenland
+  category: Geography
+  question: "Excluding continents, what is the world's largest island by area?"
+  options: ["Madagascar", "Greenland", "Borneo", "New Guinea"]
+  answer: "Greenland"
+  explanation: "Australia is classified as a continent, so Greenland takes the island title."
 
-- id: shakespeare
+- id: geo_bosphorus
+  category: Geography
+  question: "Which city lies on both sides of the Bosphorus Strait?"
+  options: ["Athens", "Cairo", "Istanbul", "Venice"]
+  answer: "Istanbul"
+  explanation: "The Bosphorus divides Istanbul into European and Asian sides."
+
+# HISTORY 
+
+- id: hist_magna_carta
+  category: History
+  question: "Which English king sealed Magna Carta in 1215?"
+  options: ["Henry VIII", "Richard III", "Edward I", "John"]
+  answer: "John"
+  explanation: "King John sealed Magna Carta at Runnymede. It was sealed rather than signed. King John is also often depicted in Robin Hood stories as the villain."
+
+- id: hist_pompeii
+  category: History
+  question: "Which Roman city was buried by the eruption of Mount Vesuvius in AD 79?"
+  options: ["Pompeii", "Carthage", "Athens", "Alexandria"]
+  answer: "Pompeii"
+  explanation: "Volcanic material preserved much of Pompeii, giving archaeologists a glimpse of Roman life."
+
+- id: hist_marie_curie
+  category: History
+  question: "Who was the first woman to win a Nobel Prize?"
+  options: ["Rosalind Franklin", "Ada Lovelace", "Marie Curie", "Dorothy Hodgkin"]
+  answer: "Marie Curie"
+  explanation: "Curie shared the 1903 Physics prize and later won the 1911 Chemistry prize."
+
+- id: hist_machu_picchu
+  category: History
+  question: "Which civilisation built Machu Picchu?"
+  options: ["Aztec", "Inca", "Maya", "Olmec"]
+  answer: "Inca"
+  explanation: "Machu Picchu is an Inca site high in the Andes in Peru."
+
+- id: hist_berlin_wall
+  category: History
+  question: "In which year did the Berlin Wall fall?"
+  options: ["1979", "1985", "1989", "1993"]
+  answer: "1989"
+  explanation: "The border opened on 9 November 1989; German reunification followed in 1990."
+
+- id: hist_rosetta_stone
+  category: History
+  question: "The Rosetta Stone was crucial to deciphering which ancient writing system?"
+  options: ["Egyptian hieroglyphs", "Linear A", "Maya glyphs", "Rongorongo"]
+  answer: "Egyptian hieroglyphs"
+  explanation: "Its decree appears in hieroglyphic, Demotic and Greek scripts, allowing scholars to compare them."
+
+- id: hist_darwin_ship
+  category: History
+  question: "On which ship did Charles Darwin make his famous voyage from 1831 to 1836?"
+  options: ["HMS Victory", "HMS Endeavour", "HMS Beagle", "HMS Bounty"]
+  answer: "HMS Beagle"
+  explanation: "Darwin collected specimens and observations during the voyage that helped shape his later work."
+
+# LITERATURE 
+
+- id: lit_frankenstein
+  category: Literature
+  question: "Who wrote Frankenstein?"
+  options: ["Bram Stoker", "Mary Shelley", "Emily Bronte", "Edgar Allan Poe"]
+  answer: "Mary Shelley"
+  explanation: "Frankenstein is the scientist's surname; his creature is not given a personal name."
+
+- id: lit_hobbit
+  category: Literature
+  question: "Who is the main hobbit in The Hobbit?"
+  options: ["Frodo Baggins", "Samwise Gamgee", "Bilbo Baggins", "Peregrin Took"]
+  answer: "Bilbo Baggins"
+  explanation: "Bilbo's adventure takes place before Frodo's (Bilbo's nephew) journey in The Lord of the Rings. "
+
+- id: lit_nineteen_eighty_four
+  category: Literature
+  question: "Who wrote the dystopian novel Nineteen Eighty-Four?"
+  options: ["Aldous Huxley", "George Orwell", "Ray Bradbury", "H. G. Wells"]
+  answer: "George Orwell"
+  explanation: "The novel introduced concepts such as Big Brother, Newspeak and thoughtcrime."
+
+- id: lit_sherlock_address
+  category: Literature
+  question: "What is Sherlock Holmes's famous London address?"
+  options: ["10 Downing Street", "221B Baker Street", "12 Grimmauld Place", "4 Privet Drive"]
+  answer: "221B Baker Street"
+  explanation: "Holmes shares his Baker Street lodgings with the trusty Dr Watson in Arthur Conan Doyle's stories."
+
+- id: lit_odyssey
+  category: Literature
+  question: "To which ancient Greek poet is the Odyssey traditionally attributed?"
+  options: ["Sophocles", "Homer", "Virgil", "Ovid"]
+  answer: "Homer"
+  explanation: "The epic follows Odysseus's long journey home after the Trojan War."
+
+- id: lit_things_fall_apart
+  category: Literature
+  question: "Who wrote Things Fall Apart?"
+  options: ["Chinua Achebe", "Wole Soyinka", "Ngugi wa Thiong'o", "Ben Okri"]
+  answer: "Chinua Achebe"
+  explanation: "Achebe's novel follows Okonkwo and explores changes in Igbo society under colonialism."
+
+- id: lit_shakespeare_midsummer_nights
   category: Literature
   question: "Who wrote A Midsummer Night's Dream?"
   options: ["Jane Austen", "Charles Dickens", "William Shakespeare", "Oscar Wilde"]
   answer: "William Shakespeare"
   explanation: "Its characters include the mischievous Puck and the fairy queen Titania."
 
-- id: piano
+# MUSIC 
+
+- id: mus_four_seasons
+  category: Music
+  question: "Who composed The Four Seasons, a set of four violin concertos?"
+  options: ["Johann Sebastian Bach", "Antonio Vivaldi", "Wolfgang Amadeus Mozart", "Franz Schubert"]
+  answer: "Antonio Vivaldi"
+  explanation: "Each concerto depicts a season, including musical thunderstorms and winter shivers."
+
+- id: mus_bohemian_rhapsody
+  category: Music
+  question: "Which band released Bohemian Rhapsody?"
+  options: ["Queen", "The Beatles", "Pink Floyd", "Led Zeppelin"]
+  answer: "Queen"
+  explanation: "Written by Freddie Mercury, the song combines ballad, opera and hard rock sections."
+
+- id: mus_abbey_road
+  category: Music
+  question: "Which Beatles album cover shows the band walking across a zebra crossing?"
+  options: ["Revolver", "Rubber Soul", "Abbey Road", "Let It Be"]
+  answer: "Abbey Road"
+  explanation: "The crossing is outside the London recording studios associated with the album. It is also the last album they recorded together!"
+
+- id: mus_cello_strings
+  category: Music
+  question: "How many strings does a standard cello have?"
+  options: ["3", "4", "5", "6"]
+  answer: "4"
+  explanation: "From lowest to highest, its strings are tuned C, G, D and A."
+
+- id: mus_crescendo
+  category: Music
+  question: "What does a crescendo instruct a musician to do?"
+  options: ["Gradually get louder", "Gradually get softer", "Gradually play faster", "Stop playing"]
+  answer: "Gradually get louder"
+  explanation: "A crescendo changes loudness. Getting gradually faster is an accelerando."
+
+- id: mus_nutcracker
+  category: Music
+  question: "Who composed the music for the ballet The Nutcracker?"
+  options: ["Igor Stravinsky", "Sergei Prokofiev", "Pyotr Ilyich Tchaikovsky", "Claude Debussy"]
+  answer: "Pyotr Ilyich Tchaikovsky"
+  explanation: "Tchaikovsky also composed the music for Swan Lake and The Sleeping Beauty."
+
+- id: mus_louis_armstrong
+  category: Music
+  question: "Alongside his distinctive singing, Louis Armstrong was especially famous for playing which instrument?"
+  options: ["Saxophone", "Trumpet", "Piano", "Double bass"]
+  answer: "Trumpet"
+  explanation: "Armstrong was a pioneering jazz trumpeter, and served as inspiration for Louis the Alligator (The Princess and the Frog, 2009)."
+
+- id: mus_piano_keys
   category: Music
   question: "How many keys does a standard modern piano have?"
   options: ["66", "72", "88", "96"]
   answer: "88"
   explanation: "There are 52 white keys and 36 black keys."
+  
+- id: mus_standard_staff
+  category: Music
+  question: "How many lines are there on a standard musical staff?"
+  options: ["4", "5", "6", "7"]
+  answer: "5"
+  explanation: "The five lines create four spaces; extra notes can use ledger lines."
 
-- id: binary
+# MOVIES
+
+- id: mov_spirited_away
+  category: Movies
+  question: "Who directed the animated film Spirited Away?"
+  options: ["Makoto Shinkai", "Hayao Miyazaki", "Satoshi Kon", "Isao Takahata"]
+  answer: "Hayao Miyazaki"
+  explanation: "The Studio Ghibli film follows Chihiro as she enters a world of spirits."
+
+- id: mov_parasite
+  category: Movies
+  question: "The film Parasite, which won Best Picture at the 2020 Oscars, comes from which country?"
+  options: ["Japan", "Thailand", "South Korea", "China"]
+  answer: "South Korea"
+  explanation: "Bong Joon Ho's film became the first non-English-language film to win Best Picture."
+
+- id: mov_godfather
+  category: Movies
+  question: "Who directed the 1972 film The Godfather?"
+  options: ["Martin Scorsese", "Francis Ford Coppola", "Stanley Kubrick", "Brian De Palma"]
+  answer: "Francis Ford Coppola"
+  explanation: "The film adapts Mario Puzo's novel about the Corleone family."
+
+- id: mov_wakanda
+  category: Movies
+  question: "What is the name of the fictional African country in Black Panther?"
+  options: ["Genovia", "Wakanda", "Latveria", "Sokovia"]
+  answer: "Wakanda"
+  explanation: "Wakanda forever!"
+
+- id: mov_toy_story
+  category: Movies
+  question: "What is the name of the cowboy toy in Toy Story?"
+  options: ["Buzz", "Woody", "Rex", "Andy"]
+  answer: "Woody"
+  explanation: "Woody is voiced by Tom Hanks in the original film; Buzz Lightyear is voiced by Tim Allen."
+
+- id: mov_inception
+  category: Movies
+  question: "In Inception, what small object does Cobb spin as a reality check?"
+  options: ["A coin", "A spinning top", "A die", "A chess piece"]
+  answer: "A spinning top"
+  explanation: "The film's final shot famously leaves the top's eventual fate unresolved."
+
+- id: mov_jaws
+  category: Movies
+  question: "Who directed the 1975 film Jaws?"
+  options: ["George Lucas", "Ridley Scott", "Steven Spielberg", "James Cameron"]
+  answer: "Steven Spielberg"
+  explanation: "Its famous two-note shark theme was composed by John Williams."
+
+# LEISURE
+
+- id: lei_monopoly
+  category: Leisure
+  question: "In classic Monopoly, what building replaces four houses when you upgrade a property?"
+  options: ["Hotel", "Shopping mall", "Skyscraper", "Castle"]
+  answer: "Hotel"
+  explanation: "Once every property in a colour group has four houses, you can pay to upgrade a property to a hotel."
+
+- id: lei_scrabble_q
+  category: Leisure
+  question: "In standard English-language Scrabble, how many points is the Q tile worth before bonuses?"
+  options: ["5", "8", "10", "12"]
+  answer: "10"
+  explanation: "Q and Z are the two highest-value letter tiles, each worth 10 points."
+
+- id: lei_badminton
+  category: Leisure
+  question: "What is the projectile hit back and forth in badminton called?"
+  options: ["Shuttlecock", "Puck", "Pelota", "Jack"]
+  answer: "Shuttlecock"
+  explanation: "A traditional shuttlecock has a feathered skirt; synthetic versions are also common."
+
+- id: lei_bowling
+  category: Leisure
+  question: "What is the maximum score in a standard game of ten-pin bowling?"
+  options: ["180", "240", "300", "360"]
+  answer: "300"
+  explanation: "A perfect game requires 12 consecutive strikes, including the two bonus rolls in the tenth frame."
+
+- id: lei_poker
+  category: Leisure
+  question: "In standard poker, what is a hand of five consecutive ranks, all in the same suit, called?"
+  options: ["Full house", "Straight flush", "Four of a kind", "Two pair"]
+  answer: "Straight flush"
+  explanation: "A royal flush is the highest possible straight flush: ten through ace in one suit."
+
+- id: lei_chess_knight
+  category: Leisure
+  question: "Which chess piece moves in an L shape?"
+  options: ["Bishop", "Rook", "Knight", "Queen"]
+  answer: "Knight"
+  explanation: "A knight moves two squares in one direction and one perpendicular to it."
+
+- id: lei_scuba
+  category: Leisure
+  question: "What does the U in SCUBA stand for?"
+  options: ["Universal", "Underwater", "Unit", "Unassisted"]
+  answer: "Underwater"
+  explanation: "SCUBA stands for Self-Contained Underwater Breathing Apparatus."
+
+- id: lei_darts
+  category: Leisure
+  question: "How many points is the inner bullseye worth on a standard darts board?"
+  options: ["25", "40", "50", "60"]
+  answer: "50"
+  explanation: "The outer bull is worth 25. However, a treble 20 scores 60, more than the inner bullseye!"
+
+# SCIENCE 
+
+- id: sci_atomic_number
+  category: Science
+  question: "An element's atomic number is determined by the number of which particles in its nucleus?"
+  options: ["Neutrons", "Protons", "Electrons", "Photons"]
+  answer: "Protons"
+  explanation: "Changing the proton count changes the element; changing the neutron count changes the isotope."
+
+- id: sci_ohm
+  category: Science
+  question: "What is the SI unit of electrical resistance?"
+  options: ["Volt", "Watt", "Ohm", "Ampere"]
+  answer: "Ohm"
+  explanation: "The ohm is named after Georg Ohm and is represented by the Greek letter omega."
+
+- id: sci_skin
+  category: Science
+  question: "What is the largest organ of the human body?"
+  options: ["Liver", "Lungs", "Brain", "Skin"]
+  answer: "Skin"
+  explanation: "The skin is an organ. The liver is the largest internal solid organ."
+
+- id: sci_nitrogen
+  category: Science
+  question: "Which gas makes up the largest proportion of Earth's dry atmosphere by volume?"
+  options: ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"]
+  answer: "Nitrogen"
+  explanation: "Dry air is roughly 78% nitrogen and 21% oxygen by volume."
+
+- id: sci_chloroplast
+  category: Science
+  question: "In plant cells, which organelles carry out photosynthesis?"
+  options: ["Mitochondria", "Chloroplasts", "Ribosomes", "Lysosomes"]
+  answer: "Chloroplasts"
+  explanation: "Chloroplasts contain chlorophyll, the pigment that helps capture light energy."
+
+- id: sci_light_year
+  category: Science
+  question: "Despite its name, a light-year is a unit of what?"
+  options: ["Time", "Distance", "Brightness", "Speed"]
+  answer: "Distance"
+  explanation: "It is the distance light travels in a vacuum in one year: about 9.46 trillion kilometres."
+
+- id: sci_carbon
+  category: Science
+  question: "Diamond and graphite are different structural forms of which element?"
+  options: ["Silicon", "Carbon", "Sulfur", "Calcium"]
+  answer: "Carbon"
+  explanation: "Their very different properties come from how their carbon atoms are bonded and arranged."
+
+
+- id: sci_even_prime
+  category: Science
+  question: "What is the only even prime number?"
+  options: ["0", "2", "4", "6"]
+  answer: "2"
+  explanation: "Every other positive even number is divisible by 2 and is greater than 2."
+
+- id: sci_red_planet
+  category: Science
+  question: "Which planet is known as the Red Planet?"
+  options: ["Venus", "Mars", "Jupiter", "Mercury"]
+  answer: "Mars"
+  explanation: "Iron oxide on its surface gives Mars its reddish appearance."
+
+- id: sci_gold_symbol
+  category: Science
+  question: "What is the chemical symbol for gold?"
+  options: ["Ag", "Au", "Fe", "Cu"]
+  answer: "Au"
+  explanation: "Au comes from the Latin word aurum. Ag is silver."
+
+- id: sci_triangle_int_angles
+  category: Science
+  question: "In Euclidean geometry, what is the sum of a triangle's interior angles?"
+  options: ["90 degrees", "180 degrees", "270 degrees", "360 degrees"]
+  answer: "180 degrees"
+  explanation: "The Euclidean qualification matters: triangles on a sphere can have a larger sum!"
+
+- id: sci_binary_test
   category: Science
   question: "What is binary 1010 in decimal?"
   options: ["8", "10", "12", "14"]
   answer: "10"
   explanation: "The place values are 8, 4, 2, 1: 8 + 0 + 2 + 0 = 10."
 
-- id: square
+- id: sci_perf_square_cube
   category: Science
   question: "What is the smallest positive integer that is both a perfect square and a perfect cube, other than 1?"
   options: ["16", "36", "64", "81"]
   answer: "64"
   explanation: "64 = 8 squared = 4 cubed. It is also 2 to the sixth power."
 
-- id: music
-  category: Music
-  question: "How many lines are there on a standard musical staff?"
-  options: ["4", "5", "6", "7"]
-  answer: "5"
-  explanation: "The five lines create four spaces; extra notes can use ledger lines."
