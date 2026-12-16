@@ -77,3 +77,42 @@
 }
 
 .research-page .research-wip { margin: 0; color: var(--muted, #6b7280); font-size: 0.95rem; }
+
+/* Pixel-art illustration inside the Optimal Transport topic only. */
+.research-page .ot-illustration {
+  --ot-ground: #f8fbff;
+  --ot-road-edge: #b7c3d2;
+  --ot-road: #e3e9f1;
+  --ot-road-mark: #8798af;
+  max-width: 640px;
+  margin: 1.2rem auto 0;
+  overflow: hidden;
+  border: 1px solid var(--research-outline);
+  border-radius: 10px;
+  background: var(--ot-ground);
+}
+[data-theme="dark"] .research-page .ot-illustration {
+  --ot-ground: #162235;
+  --ot-road-edge: #63738c;
+  --ot-road: #34445d;
+  --ot-road-mark: #9fb0c8;
+}
+.research-page .ot-illustration__labels {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  padding: 1rem clamp(1.25rem, 5vw, 3.25rem) 0;
+  gap: 1rem;
+}
+.research-page .ot-illustration__labels > div { text-align: center; }
+.research-page .ot-illustration__labels strong { display: block; color: var(--fg, #2b2f36); font-size: 0.82rem; font-weight: 650; }
+.research-page .ot-illustration__labels span { display: block; color: var(--muted, #6b7280); font-size: 0.72rem; }
+.research-page .ot-illustration__map { display: block; width: 100%; height: auto; }
+.research-page .ot-illustration__road-edge { stroke: var(--ot-road-edge); }
+.research-page .ot-illustration__road { stroke: var(--ot-road); }
+.research-page .ot-illustration__road-mark { stroke: var(--ot-road-mark); }
+.research-page .ot-illustration__sprite { image-rendering: pixelated; }
+.research-page .ot-illustration__legend { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0 0 0.9rem; padding: 0 0.8rem; color: var(--muted, #6b7280); font-size: 0.7rem; }
+.research-page .ot-illustration__legend span { width: 1.5rem; height: 0.45rem; border: 1px solid var(--ot-road-edge); background: var(--ot-road); }
+.research-page .ot-illustration figcaption { padding: 0.9rem 1rem; border-top: 1px solid var(--research-outline); color: var(--muted, #6b7280); font-size: 0.8rem; line-height: 1.75; }
+.research-page .ot-illustration figcaption strong { display: block; margin-bottom: 0.2rem; color: var(--fg, #2b2f36); font-weight: 600; }

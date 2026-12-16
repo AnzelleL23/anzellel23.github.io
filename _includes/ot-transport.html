@@ -1,0 +1,42 @@
+<figure class="ot-illustration">
+  <div class="ot-illustration__labels" aria-hidden="true">
+    <div><strong>Mines</strong><span>Supply</span></div>
+    <div><strong>Factories</strong><span>Demand</span></div>
+  </div>
+
+  <svg class="ot-illustration__map" viewBox="0 0 720 340" role="img"
+    aria-labelledby="ot-map-title ot-map-description" xmlns="http://www.w3.org/2000/svg">
+    <title id="ot-map-title">Transporting ore from mines to factories</title>
+    <desc id="ot-map-description">Two pixel-art mines on the left supply two factories on the right. Roads connect each mine to both factories, representing possible transport routes. Optimal transport chooses how much material to send along each route while meeting supply and demand at minimum total cost. The roads are illustrative; no particular optimal plan is highlighted.</desc>
+
+    <defs>
+      <path id="ot-road-top" d="M148 124H576"/>
+      <path id="ot-road-bottom" d="M148 300H576"/>
+      <path id="ot-road-down" d="M148 124H268V180H388V240H500V300H576"/>
+      <path id="ot-road-up" d="M148 300H220V244H340V184H452V124H576"/>
+      <image id="ot-mine-sprite" class="ot-illustration__sprite" href="{{ '/assets/img/research/ot-mine.png' | relative_url }}" width="152" height="140" preserveAspectRatio="xMidYMid meet"/>
+      <image id="ot-factory-sprite" class="ot-illustration__sprite" href="{{ '/assets/img/research/ot-factory.png' | relative_url }}" width="152" height="140" preserveAspectRatio="xMidYMid meet"/>
+    </defs>
+
+    <g class="ot-illustration__road-edge" fill="none" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter" shape-rendering="crispEdges">
+      <use href="#ot-road-top"/><use href="#ot-road-bottom"/><use href="#ot-road-down"/><use href="#ot-road-up"/>
+    </g>
+    <g class="ot-illustration__road" fill="none" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter" shape-rendering="crispEdges">
+      <use href="#ot-road-top"/><use href="#ot-road-bottom"/><use href="#ot-road-down"/><use href="#ot-road-up"/>
+    </g>
+    <g class="ot-illustration__road-mark" fill="none" stroke-width="2" stroke-dasharray="7 10" shape-rendering="crispEdges">
+      <use href="#ot-road-top"/><use href="#ot-road-bottom"/><use href="#ot-road-down"/><use href="#ot-road-up"/>
+    </g>
+
+    <use href="#ot-mine-sprite" x="24" y="6"/>
+    <use href="#ot-mine-sprite" x="24" y="182"/>
+    <use href="#ot-factory-sprite" x="544" y="6"/>
+    <use href="#ot-factory-sprite" x="544" y="182"/>
+  </svg>
+
+  <p class="ot-illustration__legend"><span aria-hidden="true"></span>Available transport routes</p>
+  <figcaption>
+    <strong>Which mine should supply which factory—and how much?</strong>
+    Find a transport plan that meets supply and demand while minimising the total transport cost.
+  </figcaption>
+</figure>
