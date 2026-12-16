@@ -446,7 +446,7 @@
   question: "The Atacama Desert lies mainly in which country?"
   options: ["Australia", "Egypt", "Chile", "Mongolia"]
   answer: "Chile"
-  explanation: "The Atacama stretches along northern Chile. Parts of it receive extraordinarily little rainfall."
+  explanation: "The Atacama stretches along northern Chile. It is also the driest nonpolar desert in the world!"
 
 - id: geo_baikal
   category: Geography
@@ -467,14 +467,14 @@
   question: "Mount Kilimanjaro is in which African country?"
   options: ["Kenya", "Tanzania", "Ethiopia", "Uganda"]
   answer: "Tanzania"
-  explanation: "Kilimanjaro is Africa's highest mountain. Its three volcanic cones are Kibo, Mawenzi and Shira."
+  explanation: "Kilimanjaro is Africa's highest mountain. It is referenced in the song Africa (1982) by Toto. "
 
 - id: geo_petra
   category: Geography
   question: "The ancient rock-cut city of Petra is in which country?"
   options: ["Türkiye", "Greece", "Jordan", "Egypt"]
   answer: "Jordan"
-  explanation: "Petra was a major centre of the Nabataean kingdom. Its buildings were carved into rose-coloured sandstone."
+  explanation: "Petra's buildings were carved into rose-coloured sandstone. It is also one of the New Seven Wonders of the World (2007)! "
 
 - id: geo_mekong_delta
   category: Geography
@@ -488,21 +488,21 @@
   question: "Which canal connects the Mediterranean Sea and the Red Sea?"
   options: ["Corinth Canal", "Panama Canal", "Kiel Canal", "Suez Canal"]
   answer: "Suez Canal"
-  explanation: "The Suez Canal crosses Egypt. It lets ships travel between Europe and Asia without sailing around Africa."
+  explanation: "Opened in 1869, the Suez Canal lets ships travel between Europe and Asia without sailing around Africa."
 
 - id: geo_panama
   category: Geography
   question: "The Panama Canal provides a shipping route between which two oceans?"
   options: ["Atlantic and Pacific", "Atlantic and Indian", "Pacific and Arctic", "Indian and Arctic"]
   answer: "Atlantic and Pacific"
-  explanation: "The canal crosses the Isthmus of Panama. Locks lift ships above sea level to pass through Gatun Lake."
+  explanation: "Opened in 1914, the Panama Canal crosses the Isthmus of Panama."
 
 - id: geo_bering
   category: Geography
   question: "Which strait separates Alaska from the Russian Far East?"
   options: ["Bering Strait", "Strait of Messina", "Strait of Malacca", "Strait of Dover"]
   answer: "Bering Strait"
-  explanation: "The Bering Strait separates North America and Asia. The Diomede Islands sit between its two shores."
+  explanation: "The Bering Strait separates North America and Asia. During the ice age, you could actually walk between the two continents!."
 
 - id: geo_urals
   category: Geography
@@ -546,13 +546,6 @@
   answer: "Queensland"
   explanation: "The reef system runs along northeastern Australia. Its corals are animals that build calcium carbonate skeletons."
 
-- id: geo_rift_valley
-  category: Geography
-  question: "The East African Rift is associated with which geological process?"
-  options: ["Two oceans freezing together", "Continental plates pulling apart", "Sand dunes turning to rock", "The Moon pulling land upwards"]
-  answer: "Continental plates pulling apart"
-  explanation: "The rift is a zone where Earth's crust is stretching. Over geological time, continental rifting can create an ocean basin."
-
 - id: geo_lima
   category: Geography
   question: "Which South American capital stands on Peru's Pacific coast?"
@@ -565,21 +558,21 @@
   question: "Which city is the capital of Canada?"
   options: ["Ottawa", "Toronto", "Vancouver", "Montreal"]
   answer: "Ottawa"
-  explanation: "Ottawa lies in Ontario beside the Ottawa River. Across the river is Gatineau, in Quebec."
+  explanation: "Ottawa lies in Ontario beside the Ottawa River."
 
 - id: geo_hanoi
   category: Geography
   question: "Which city is the capital of Vietnam?"
   options: ["Hue", "Da Nang", "Ho Chi Minh City", "Hanoi"]
   answer: "Hanoi"
-  explanation: "Hanoi is in northern Vietnam near the Red River. Ho Chi Minh City, farther south, is a different city."
+  explanation: "Hanoi is in northern Vietnam near the Red River. Ho Chi Minh City, farther south, is a different city!"
 
 - id: geo_mongolia_capital
   category: Geography
   question: "Which city is the capital of Mongolia?"
   options: ["Tashkent", "Bishkek", "Dushanbe", "Ulaanbaatar"]
   answer: "Ulaanbaatar"
-  explanation: "Ulaanbaatar lies in the valley of the Tuul River. Mongolia is landlocked between Russia and China."
+  explanation: "Mongolia is landlocked between Russia and China."
 
 - id: geo_kathmandu
   category: Geography
@@ -593,7 +586,7 @@
   question: "Which city is the capital of Bhutan?"
   options: ["Dhaka", "Vientiane", "Colombo", "Thimphu"]
   answer: "Thimphu"
-  explanation: "Thimphu lies in a Himalayan valley. Bhutan is between India and China."
+  explanation: "Thimphu lies in a Himalayan valley, and is also the only capital city in the world with no traffic lights!"
 
 - id: geo_quito
   category: Geography
@@ -607,7 +600,7 @@
   question: "Which Bolivian city is the seat of the national government, while Sucre is the constitutional capital?"
   options: ["La Paz", "Potosí", "Santa Cruz", "Cochabamba"]
   answer: "La Paz"
-  explanation: "Bolivia's capital arrangement is a useful trivia trap: Sucre is the constitutional capital, while the government sits in La Paz."
+  explanation: "Bolivia's capital arrangement is a classic trivia trap: Sucre is the constitutional capital, while the government sits in La Paz."
 
 - id: geo_istanbul_seas
   category: Geography
@@ -615,13 +608,6 @@
   options: ["Sea of Marmara", "Adriatic Sea", "Baltic Sea", "Caspian Sea"]
   answer: "Sea of Marmara"
   explanation: "The Bosphorus runs through Istanbul. The Sea of Marmara connects onward to the Aegean through the Dardanelles."
-
-- id: geo_lake_titicaca
-  category: Geography
-  question: "Lake Titicaca straddles the border between Peru and which other country?"
-  options: ["Bolivia", "Colombia", "Ecuador", "Chile"]
-  answer: "Bolivia"
-  explanation: "The lake sits high in the Andes. It is shared by Peru to the west and Bolivia to the east."
 
 - id: geo_victoria_falls
   category: Geography
@@ -635,7 +621,7 @@
   question: "Angel Falls is in which South American country?"
   options: ["Brazil", "Venezuela", "Argentina", "Ecuador"]
   answer: "Venezuela"
-  explanation: "The falls plunge from a tabletop mountain called Auyán-tepui. Such flat-topped mountains are known as tepuis."
+  explanation: "Angel Falls is also known as the highest waterfall in the world!"
 
 - id: geo_iguazu
   category: Geography
@@ -644,26 +630,19 @@
   answer: "Argentina and Brazil"
   explanation: "The falls are part of the Iguazú River. Nearby Paraguay joins the region's famous three-country border area, but not the main falls border."
 
-- id: geo_okavango
-  category: Geography
-  question: "The Okavango Delta is principally in which country?"
-  options: ["Zambia", "Botswana", "Angola", "Namibia"]
-  answer: "Botswana"
-  explanation: "The Okavango spreads into an inland delta instead of reaching the sea. Its waters support a rich wetland ecosystem."
-
 - id: geo_sahara
   category: Geography
   question: "The Sahara stretches across which part of Africa?"
   options: ["The southern tip only", "Southern Africa", "North Africa", "Central Africa"]
   answer: "North Africa"
-  explanation: "The Sahara is a hot desert. Antarctica is a desert too, because deserts are defined by low precipitation rather than heat."
+  explanation: "Saying 'Sahara Desert' is a bit repetitive since 'Sahara' already means desert."
 
 - id: geo_gobi
   category: Geography
   question: "The Gobi Desert spans parts of China and which other country?"
   options: ["India", "Mongolia", "Kazakhstan", "Iran"]
   answer: "Mongolia"
-  explanation: "The Gobi is a cold desert, with severe winters. Desert landscapes do not have to be covered in sand dunes."
+  explanation: "The Gobi is a cold desert, with severe winters. Desert landscapes do not have to be covered in sand dunes!"
 
 - id: geo_patagonia
   category: Geography
@@ -677,7 +656,7 @@
   question: "Which island is shared by Brunei, Indonesia and Malaysia?"
   options: ["Sulawesi", "Borneo", "Java", "Sumatra"]
   answer: "Borneo"
-  explanation: "Borneo has territory belonging to three countries. Brunei occupies a small area on its northern coast."
+  explanation: "Borneo has territory belonging to three countries. It is also the third largest island in the world!"
 
 - id: geo_hispaniola
   category: Geography
@@ -705,7 +684,7 @@
   question: "Which narrow strait separates southeastern India from northern Sri Lanka?"
   options: ["Bass Strait", "Bering Strait", "Torres Strait", "Palk Strait"]
   answer: "Palk Strait"
-  explanation: "The Palk Strait is named after Robert Palk. India and Sri Lanka are also separated by the shallow waters around Adam's Bridge."
+  explanation: "The Palk Strait is named after Robert Palk, who served as governor of the Madras Presidency (1755–1763) during the British East India Company era."
 
 - id: geo_bass_strait
   category: Geography
@@ -726,7 +705,7 @@
   question: "Which Great Lake lies entirely within the United States?"
   options: ["Lake Michigan", "Lake Superior", "Lake Erie", "Lake Huron"]
   answer: "Lake Michigan"
-  explanation: "The other four Great Lakes are shared with Canada. Lake Michigan connects to Lake Huron through the Straits of Mackinac."
+  explanation: "The other four Great Lakes are shared with Canada."
 
 - id: geo_dead_sea
   category: Geography
@@ -740,7 +719,7 @@
   question: "The Caspian Sea is best described as what?"
   options: ["An Arctic inlet", "A large inland body of water", "A river in Siberia", "A branch of the Pacific"]
   answer: "A large inland body of water"
-  explanation: "The Caspian has no natural outlet to the world ocean. Its name says 'sea', but it is an enclosed inland water body."
+  explanation: "The Caspian has no natural outlet to the world ocean. Its name says 'sea', but it is actually an enclosed inland water body."
 
 - id: geo_equator_latitude
   category: Geography
@@ -803,7 +782,7 @@
   question: "Mount Fuji is on which Japanese island?"
   options: ["Kyushu", "Hokkaido", "Shikoku", "Honshu"]
   answer: "Honshu"
-  explanation: "Honshu is Japan's main island. Mount Fuji is a volcano and a prominent subject in Japanese art."
+  explanation: "Honshu is Japan's main island, and is also the largest island in Japan."
 
 - id: geo_java_city
   category: Geography
@@ -889,28 +868,28 @@
   question: "Johannes Gutenberg is associated with introducing which technology to fifteenth-century Europe?"
   options: ["The electric telegraph", "Printing with movable metal type", "Photography", "Steam-powered railways"]
   answer: "Printing with movable metal type"
-  explanation: "Movable type allowed letters to be rearranged and reused. Printing and movable-type traditions already existed in East Asia before Gutenberg."
+  explanation: "Movable type allowed letters to be rearranged and reused. Printing and movable-type traditions already existed in East Asia before Gutenberg. There is also a famous Broadway musical losely based on his life story."
 
 - id: hist_paper_origins
   category: History
   question: "Paper-making was developed in which ancient civilisation?"
   options: ["China", "Ancient Greece", "Rome", "Inca civilisation"]
   answer: "China"
-  explanation: "China developed paper long before it spread westward. Cai Lun is traditionally associated with major improvements to the process."
+  explanation: "China developed paper long before it spread westward."
 
 - id: hist_terracotta
   category: History
   question: "The Terracotta Army was created for the tomb of which Chinese ruler?"
   options: ["Emperor Taizong", "Qin Shi Huang", "Kublai Khan", "Sun Yat-sen"]
   answer: "Qin Shi Huang"
-  explanation: "Qin Shi Huang was the first emperor of a unified China. The life-sized figures were intended to accompany him in the afterlife."
+  explanation: "Qin Shi Huang was the first emperor of a unified China. The life-sized figures were intended to accompany him in the afterlife and can be found in Xi'An today."
 
 - id: hist_ashoka
   category: History
   question: "The Mauryan emperor Ashoka became a major patron of which religion?"
   options: ["Zoroastrianism", "Shinto", "Jainism", "Buddhism"]
   answer: "Buddhism"
-  explanation: "Ashoka promoted Buddhist teachings after the destructive Kalinga War. His messages were inscribed on rocks and pillars."
+  explanation: "Ashoka promoted Buddhist teachings after the destructive Kalinga War. The blue symbol on the middle of India's national flag is called the 'Ashoka Wheel'."
 
 - id: hist_edo
   category: History
@@ -926,13 +905,6 @@
   answer: "1868"
   explanation: "The restoration ended Tokugawa shogunate rule. It was followed by major political, social and industrial changes."
 
-- id: hist_tokugawa
-  category: History
-  question: "The Tokugawa shogunate governed which country?"
-  options: ["Vietnam", "China", "Japan", "Korea"]
-  answer: "Japan"
-  explanation: "The shogunate ruled from Edo for over two centuries. The emperor remained an important institution, but shoguns held political power."
-
 - id: hist_temujin
   category: History
   question: "Temüjin is better known by which title?"
@@ -945,7 +917,7 @@
   question: "Kublai Khan founded which Chinese imperial dynasty?"
   options: ["Yuan", "Ming", "Tang", "Qing"]
   answer: "Yuan"
-  explanation: "The Yuan was a Mongol-led dynasty. Kublai was a grandson of Genghis Khan."
+  explanation: "The Yuan was a Mongol-led dynasty. Kublai was a grandson of Genghis Khan. Kublai also employed Marco Polo as a foreign emissary and official."
 
 - id: hist_angkor
   category: History
@@ -987,7 +959,7 @@
   question: "Singapore fell to Japanese forces during the Second World War in which year?"
   options: ["1937", "1945", "1940", "1942"]
   answer: "1942"
-  explanation: "The British surrender took place in February 1942. The Japanese occupation lasted until 1945."
+  explanation: "The British surrender took place in February 1942, which Winston Churchill called 'the worst disaster and largest capitulation in British history'."
 
 - id: hist_singapore_independence
   category: History
@@ -1015,7 +987,7 @@
   question: "Which Egyptian leader nationalised the Suez Canal in 1956?"
   options: ["Anwar Sadat", "King Farouk", "Muhammad Ali Pasha", "Gamal Abdel Nasser"]
   answer: "Gamal Abdel Nasser"
-  explanation: "Nationalisation brought the canal under Egyptian control. It triggered the international confrontation known as the Suez Crisis."
+  explanation: "This is a trick question! Sadat only took office from 1970. "
 
 - id: hist_toussaint
   category: History
@@ -1029,7 +1001,7 @@
   question: "Haiti declared independence from which colonial power in 1804?"
   options: ["France", "Britain", "Portugal", "Spain"]
   answer: "France"
-  explanation: "Haitian independence followed a revolution led largely by formerly enslaved people. Jean-Jacques Dessalines proclaimed the new state."
+  explanation: "Haitian independence followed a revolution led largely by formerly enslaved people, and is the first nation founded by a successful slave revolt."
 
 - id: hist_bolivar
   category: History
@@ -1064,14 +1036,8 @@
   question: "Which Chinese admiral led major Ming-dynasty voyages across the Indian Ocean?"
   options: ["Sima Qian", "Sun Tzu", "Confucius", "Zheng He"]
   answer: "Zheng He"
-  explanation: "Zheng He's fleets visited ports across Asia and reached East Africa. The expeditions took place in the early fifteenth century."
+  explanation: "Zheng He's fleets visited ports across Asia and reached East Africa. There is a brilliant museum showcasing his adventures in Malacca!"
 
-- id: hist_ibn_battuta
-  category: History
-  question: "The medieval traveller Ibn Battuta came from which present-day country?"
-  options: ["Morocco", "Iran", "Türkiye", "India"]
-  answer: "Morocco"
-  explanation: "Ibn Battuta was born in Tangier. Accounts of his extensive travels were recorded in a work commonly called the Rihla."
 
 - id: hist_marco_polo
   category: History
@@ -1099,14 +1065,14 @@
   question: "Constantinople was named in honour of which Roman emperor?"
   options: ["Trajan", "Hadrian", "Constantine I", "Claudius"]
   answer: "Constantine I"
-  explanation: "Constantine refounded the city of Byzantium as an imperial capital. Its location linked major routes between Europe and Asia."
+  explanation: "This one might have been too easy!"
 
 - id: hist_ides_march
   category: History
   question: "Julius Caesar was assassinated on the Ides of which month in 44 BC?"
   options: ["October", "January", "July", "March"]
   answer: "March"
-  explanation: "The Ides of March fell on March 15. In the Roman calendar, the Ides was a named day rather than a general word for the middle of a month."
+  explanation: "The Ides of March fell on March 15. Beware the 'Ides of March' is a famous warning from William Shakespeare's Julius Caesar. "
 
 - id: hist_augustus
   category: History
@@ -1120,21 +1086,8 @@
   question: "What does the historical term Pax Romana mean?"
   options: ["Roman army", "Roman road", "Roman law", "Roman peace"]
   answer: "Roman peace"
-  explanation: "The term describes a long period of relative stability across much of the empire. It did not mean that all warfare stopped."
+  explanation: "The term describes a long period of relative stability across much of the empire, beginning with Augustus. It did not mean that all warfare stopped."
 
-- id: hist_hadrians_wall
-  category: History
-  question: "Hadrian's Wall was built across which part of Roman Britain?"
-  options: ["Western Scotland", "Eastern Ireland", "Southern Wales", "Northern England"]
-  answer: "Northern England"
-  explanation: "The wall marked a fortified frontier. It does not follow the modern border between England and Scotland."
-
-- id: hist_appian_way
-  category: History
-  question: "The ancient Via Appia is better known in English as what?"
-  options: ["Appian Way", "Silk Road", "Royal Road", "Amber Route"]
-  answer: "Appian Way"
-  explanation: "The Appian Way was one of Rome's major roads. It connected the capital with important settlements in southern Italy."
 
 - id: hist_athens_democracy
   category: History
@@ -1162,7 +1115,7 @@
   question: "The Norman Conquest of England is closely associated with which battle in 1066?"
   options: ["Battle of Hastings", "Battle of Waterloo", "Battle of Agincourt", "Battle of Bosworth"]
   answer: "Battle of Hastings"
-  explanation: "William of Normandy defeated Harold Godwinson. William was crowned king later that year."
+  explanation: "William of Normandy defeated Harold Godwinson. William was crowned king (on Christmas day) later that year."
 
 - id: hist_bayeux
   category: History
@@ -1190,7 +1143,7 @@
   question: "Who founded England's Tudor dynasty after winning the Battle of Bosworth?"
   options: ["Henry VIII", "Edward VI", "Henry VII", "Richard III"]
   answer: "Henry VII"
-  explanation: "Henry VII defeated Richard III in 1485. His son Henry VIII is more famous, but did not found the dynasty."
+  explanation: "Henry VII defeated Richard III in 1485. His son Henry VIII is more famous, and there is even a musical about him (Six)."
 
 - id: hist_armada
   category: History
@@ -1248,12 +1201,6 @@
   answer: "Steam engine"
   explanation: "Watt improved the efficiency of existing steam engines, notably with a separate condenser. He did not invent the first steam engine."
 
-- id: hist_darby
-  category: History
-  question: "Abraham Darby I helped transform iron production by using what fuel for smelting?"
-  options: ["Coke", "Peat alone", "Kerosene", "Natural gas"]
-  answer: "Coke"
-  explanation: "Coke is made from coal. Its use reduced ironmaking's reliance on charcoal produced from wood."
 
 - id: hist_wright_flight
   category: History
@@ -1290,19 +1237,12 @@
   answer: "West Berlin"
   explanation: "Western aircraft delivered food, fuel and other supplies. The blockade restricted surface access to the western sectors of Berlin."
 
-- id: hist_marshall_plan
-  category: History
-  question: "The Marshall Plan provided US assistance mainly for what purpose after the Second World War?"
-  options: ["Exploring Antarctica", "European economic recovery", "Funding the first Crusade", "Building the Panama Canal"]
-  answer: "European economic recovery"
-  explanation: "The programme was named after George C. Marshall. It aimed to help rebuild European economies damaged by the war."
-
 - id: hist_un_founding
   category: History
   question: "The United Nations was founded in which year?"
   options: ["1965", "1945", "1914", "1919"]
   answer: "1945"
-  explanation: "The UN was established after the Second World War. Its Charter was signed in San Francisco."
+  explanation: "The UN was established after the Second World War."
 
 - id: hist_league_nations
   category: History
@@ -1316,21 +1256,21 @@
   question: "Which country granted women the vote in national parliamentary elections in 1893?"
   options: ["Japan", "Switzerland", "France", "New Zealand"]
   answer: "New Zealand"
-  explanation: "New Zealand's 1893 law was a landmark in women's suffrage. The right to stand for Parliament came later, in 1919."
+  explanation: "New Zealand is also the first country to allow women to vote."
 
 - id: hist_magellan_expedition
   category: History
   question: "Which expedition completed the first circumnavigation of Earth, returning to Spain in 1522?"
   options: ["Columbus's first voyage", "Cook's first voyage", "Vasco da Gama's first voyage", "The Magellan–Elcano expedition"]
   answer: "The Magellan–Elcano expedition"
-  explanation: "Magellan died before the voyage ended. Juan Sebastián Elcano commanded the surviving ship on the final leg home."
+  explanation: "Magellan died before the voyage ended, on Cebu, Philippines. There is even a statue commemorating the local chieftain who led local forces against him."
 
 - id: hist_vasco_da_gama
   category: History
   question: "Vasco da Gama's voyage reached India by sailing around which continent?"
   options: ["Australia", "Africa", "South America", "Antarctica"]
   answer: "Africa"
-  explanation: "His fleet rounded southern Africa and crossed the Indian Ocean. The voyage established a direct sea route from Europe to India."
+  explanation: "His fleet rounded southern Africa and crossed the Indian Ocean, establishing a direct sea route from Europe to India."
 
 - id: hist_cleopatra_dynasty
   category: History
@@ -1346,7 +1286,7 @@
   question: "Who wrote Pride and Prejudice?"
   options: ["Elizabeth Gaskell", "Virginia Woolf", "Jane Austen", "George Eliot"]
   answer: "Jane Austen"
-  explanation: "Austen's novel follows Elizabeth Bennet and her family. Its early title was First Impressions."
+  explanation: "Austen's novel follows Elizabeth Bennet and her family."
 
 - id: lit_jane_eyre
   category: Literature
@@ -1360,21 +1300,21 @@
   question: "Wuthering Heights centres on the relationship between Catherine Earnshaw and whom?"
   options: ["Heathcliff", "Edward Rochester", "Gabriel Oak", "Mr Darcy"]
   answer: "Heathcliff"
-  explanation: "Heathcliff is central to Emily Brontë's novel. Darcy and Rochester belong to different nineteenth-century novels."
+  explanation: "Heathcliff is central to Emily Brontë's novel."
 
 - id: lit_gatsby
   category: Literature
   question: "Who wrote The Great Gatsby?"
   options: ["William Faulkner", "Ernest Hemingway", "John Steinbeck", "F. Scott Fitzgerald"]
   answer: "F. Scott Fitzgerald"
-  explanation: "The novel explores wealth and reinvention in 1920s America. Nick Carraway narrates Gatsby's story."
+  explanation: "The novel explores wealth and reinvention in 1920s America."
 
 - id: lit_mockingbird
   category: Literature
   question: "Who narrates To Kill a Mockingbird?"
   options: ["Tom Robinson", "Atticus Finch", "Boo Radley", "Scout Finch"]
   answer: "Scout Finch"
-  explanation: "Scout recounts events from her childhood in Alabama. Her father, Atticus, is the lawyer at the centre of the trial."
+  explanation: "Scout recounts events from her childhood in Alabama. Her father, Atticus Finch, is the lawyer at the centre of the trial."
 
 - id: lit_beloved
   category: Literature
@@ -1395,28 +1335,15 @@
   question: "The Republic of Gilead is the setting of which novel?"
   options: ["Fahrenheit 451", "The Road", "Brave New World", "The Handmaid's Tale"]
   answer: "The Handmaid's Tale"
-  explanation: "Margaret Atwood's dystopia imagines a society built around rigid control of women's lives. Its narrator is known as Offred."
+  explanation: "Margaret Atwood's dystopia imagines a society built around rigid control of women's lives."
 
-- id: lit_blindness
-  category: Literature
-  question: "Who wrote the novel Blindness?"
-  options: ["José Saramago", "Mario Vargas Llosa", "Jorge Luis Borges", "Gabriel García Márquez"]
-  answer: "José Saramago"
-  explanation: "The Portuguese novelist imagines an epidemic of unexplained blindness. Most characters are identified by descriptions rather than personal names."
 
 - id: lit_macondo
   category: Literature
   question: "The fictional town of Macondo is central to which novel?"
   options: ["One Hundred Years of Solitude", "The Alchemist", "Don Quixote", "The Old Man and the Sea"]
   answer: "One Hundred Years of Solitude"
-  explanation: "García Márquez follows several generations of the Buendía family. The book is closely associated with magical realism."
-
-- id: lit_house_spirits
-  category: Literature
-  question: "Who wrote The House of the Spirits?"
-  options: ["Clarice Lispector", "Elena Ferrante", "Laura Esquivel", "Isabel Allende"]
-  answer: "Isabel Allende"
-  explanation: "Allende's novel traces the Trueba family across generations. Family history, politics and supernatural elements are woven together."
+  explanation: "García Márquez follows several generations of the Buendía family."
 
 - id: lit_quixote
   category: Literature
@@ -1430,7 +1357,7 @@
   question: "Gregor Samsa wakes to find himself transformed in which Kafka work?"
   options: ["The Trial", "The Metamorphosis", "The Castle", "A Hunger Artist"]
   answer: "The Metamorphosis"
-  explanation: "Kafka describes Gregor as a monstrous verminous creature. The text does not neatly identify him as a particular insect species."
+  explanation: "Kafka describes Gregor as a monstrous verminous creature, though the text does not explicitly identify him as a particular insect species."
 
 - id: lit_raskolnikov
   category: Literature
@@ -1451,14 +1378,14 @@
   question: "Which captain obsessively pursues the white whale in Moby-Dick?"
   options: ["Flint", "Ahab", "Nemo", "Hook"]
   answer: "Ahab"
-  explanation: "Herman Melville's narrator is Ishmael. Ahab's determination to find the whale drives the voyage of the Pequod."
+  explanation: "Captain Ahab's determination to find the whale drives the voyage of the Pequod."
 
 - id: lit_santiago
   category: Literature
   question: "Santiago, an ageing fisherman, is the central character of which Hemingway work?"
   options: ["For Whom the Bell Tolls", "A Farewell to Arms", "The Old Man and the Sea", "The Sun Also Rises"]
   answer: "The Old Man and the Sea"
-  explanation: "Santiago struggles with a large marlin off Cuba. The short novel explores endurance, pride and loss."
+  explanation: "Santiago struggles with a large marlin off Cuba."
 
 - id: lit_grapes_wrath
   category: Literature
@@ -1467,47 +1394,6 @@
   answer: "The Grapes of Wrath"
   explanation: "Steinbeck follows the family from Oklahoma towards California. Their journey reflects the hardship of Dust Bowl migration."
 
-- id: lit_americanah
-  category: Literature
-  question: "Who wrote Americanah?"
-  options: ["Wole Soyinka", "Chinua Achebe", "Ben Okri", "Chimamanda Ngozi Adichie"]
-  answer: "Chimamanda Ngozi Adichie"
-  explanation: "The novel follows Ifemelu and Obinze across different countries. Migration, race and identity are central themes."
-
-- id: lit_small_things
-  category: Literature
-  question: "The God of Small Things is set largely in which Indian state?"
-  options: ["Gujarat", "Kerala", "Punjab", "Rajasthan"]
-  answer: "Kerala"
-  explanation: "Arundhati Roy's novel centres on the twins Estha and Rahel. Its narrative moves back and forth through their family history."
-
-- id: lit_midnight_children
-  category: Literature
-  question: "Who wrote Midnight's Children?"
-  options: ["Vikram Seth", "Rohinton Mistry", "Amitav Ghosh", "Salman Rushdie"]
-  answer: "Salman Rushdie"
-  explanation: "The novel connects Saleem Sinai's life with the history of independent India. Its children possess unusual powers."
-
-- id: lit_inheritance_loss
-  category: Literature
-  question: "The Inheritance of Loss was written by which author?"
-  options: ["Kiran Desai", "Anita Desai", "Jhumpa Lahiri", "Arundhati Roy"]
-  answer: "Kiran Desai"
-  explanation: "Kiran Desai won the 2006 Booker Prize for the novel. Anita Desai, another novelist, is her mother."
-
-- id: lit_suitable_boy
-  category: Literature
-  question: "Who wrote the novel A Suitable Boy?"
-  options: ["Ruskin Bond", "Aravind Adiga", "V. S. Naipaul", "Vikram Seth"]
-  answer: "Vikram Seth"
-  explanation: "The novel follows several families in post-independence India. Lata's possible marriage is one thread linking its large cast."
-
-- id: lit_white_tiger
-  category: Literature
-  question: "Balram Halwai narrates which novel?"
-  options: ["The White Tiger", "The Namesake", "The English Patient", "Life of Pi"]
-  answer: "The White Tiger"
-  explanation: "Aravind Adiga tells Balram's story through letters to a visiting Chinese premier. Balram describes his rise from poverty to business ownership."
 
 - id: lit_never_let_me
   category: Literature
@@ -1521,7 +1407,7 @@
   question: "The Little Prince was written by which French aviator and author?"
   options: ["Albert Camus", "Jules Verne", "Antoine de Saint-Exupéry", "Victor Hugo"]
   answer: "Antoine de Saint-Exupéry"
-  explanation: "The story is narrated by an aviator stranded in a desert. Saint-Exupéry also drew its original illustrations."
+  explanation: "Saint-Exupéry also drew its original illustrations. Sadly, he passed in 1944 when his reconnaissance aircraft disappeared over the Mediterranean Sea."
 
 - id: lit_peter_rabbit
   category: Literature
@@ -1537,20 +1423,6 @@
   answer: "Hundred Acre Wood"
   explanation: "A. A. Milne drew inspiration from places in Ashdown Forest. Pooh's companions include Piglet, Eeyore and Tigger."
 
-- id: lit_willows
-  category: Literature
-  question: "Mole, Rat, Badger and Toad appear in which book?"
-  options: ["Watership Down", "Charlotte's Web", "The Jungle Book", "The Wind in the Willows"]
-  answer: "The Wind in the Willows"
-  explanation: "Kenneth Grahame's story combines riverside friendship with Toad's chaotic adventures. Rat is actually a water vole."
-
-- id: lit_watership
-  category: Literature
-  question: "The main characters of Watership Down are what animals?"
-  options: ["Foxes", "Badgers", "Otters", "Rabbits"]
-  answer: "Rabbits"
-  explanation: "Richard Adams follows rabbits searching for a new home. They have their own language, mythology and social customs."
-
 - id: lit_narnia_lion
   category: Literature
   question: "What is the name of the lion in C. S. Lewis's Narnia books?"
@@ -1563,7 +1435,7 @@
   question: "Who wrote the novella Coraline?"
   options: ["Lemony Snicket", "Neil Gaiman", "Philip Pullman", "Roald Dahl"]
   answer: "Neil Gaiman"
-  explanation: "Coraline discovers a version of her home with an unsettling Other Mother. The novella later inspired a stop-motion film."
+  explanation: "Coraline discovers a version of her home with an unsettling Other Mother. There is a brilliant stop-motion film based on the book. "
 
 - id: lit_matilda
   category: Literature
@@ -1572,12 +1444,6 @@
   answer: "Trunchbull"
   explanation: "Miss Trunchbull runs the school through intimidation. Miss Honey, in contrast, recognises Matilda's abilities and treats her kindly."
 
-- id: lit_earthsea
-  category: Literature
-  question: "Ged is a wizard in which author's Earthsea stories?"
-  options: ["Ursula K. Le Guin", "Tamora Pierce", "Diana Wynne Jones", "Robin Hobb"]
-  answer: "Ursula K. Le Guin"
-  explanation: "True names have special power in Earthsea. Ged is also known by the use-name Sparrowhawk."
 
 - id: lit_dune_planet
   category: Literature
@@ -1599,13 +1465,6 @@
   options: ["Arthur C. Clarke", "Isaac Asimov", "Douglas Adams", "Terry Pratchett"]
   answer: "Douglas Adams"
   explanation: "The story began as a radio comedy before becoming a series of books. Its advice includes always knowing where your towel is."
-
-- id: lit_foundation
-  category: Literature
-  question: "Hari Seldon and the science of psychohistory belong to which science-fiction series?"
-  options: ["The Expanse", "Foundation", "Dune", "Earthsea"]
-  answer: "Foundation"
-  explanation: "Isaac Asimov imagines mathematical predictions about large populations. Individual people remain much harder to predict."
 
 - id: lit_orient_express
   category: Literature
@@ -1633,7 +1492,7 @@
   question: "Who wrote Strange Case of Dr Jekyll and Mr Hyde?"
   options: ["Robert Louis Stevenson", "Bram Stoker", "Oscar Wilde", "H. G. Wells"]
   answer: "Robert Louis Stevenson"
-  explanation: "Stevenson's novella explores a divided identity. Jekyll and Hyde have since become shorthand for sharply contrasting sides of one person."
+  explanation: "Jekyll and Hyde have since become shorthand for sharply contrasting sides of one person. RLS also wrote 'Treasure Island'!"
 
 - id: lit_silver
   category: Literature
