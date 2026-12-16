@@ -6,6 +6,9 @@ permalink: /misc/
 
 <link rel="stylesheet" href="{{ '/assets/css/misc.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
+<link rel="stylesheet" href="{{ '/assets/vendor/leaflet/leaflet.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/dive-map.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+
 <div class="misc-page">
   <p class="misc-lead">Random content that may or may not be interesting.</p>
 
@@ -17,7 +20,7 @@ permalink: /misc/
 
   <section class="misc-section" aria-labelledby="section-1">
     <h2 id="section-1">Section 1</h2>
-    <p class="misc-placeholder">WIP</p>
+    {% include dive-map.html %}
   </section>
 
   <section class="misc-section" aria-labelledby="trivia">
@@ -62,3 +65,6 @@ permalink: /misc/
 </div>
 
 <script src="{{ '/assets/js/misc-trivia.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+
+<script src="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/dive-map.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

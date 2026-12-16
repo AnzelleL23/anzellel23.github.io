@@ -1,0 +1,51 @@
+<section class="dive-log" id="dive-log" aria-labelledby="dive-log-title"
+  data-dive-log data-locations="{{ site.data.dives.locations | jsonify | escape }}"
+  data-land-url="{{ '/assets/maps/world-land.geojson' | relative_url }}">
+  <div class="dive-log__header">
+    <div>
+      <h3 id="dive-log-title">Dive log</h3>
+      <p>A little collection of underwater adventures. Select a pin to explore.</p>
+    </div>
+    <button class="dive-log__reset" type="button" data-dive-reset hidden>World view</button>
+  </div>
+
+  <div class="dive-log__stats" aria-label="Dive log summary" data-dive-stats hidden>
+    <span><strong data-dive-locations>0</strong> <span data-dive-locations-label>locations</span></span>
+    <span><strong data-dive-count>0</strong> dives logged</span>
+    <span><strong data-dive-countries>0</strong> <span data-dive-countries-label>countries</span></span>
+  </div>
+
+  <div class="dive-log__map-frame">
+    <div class="dive-log__map" data-dive-map role="region" aria-label="Interactive world map of dive locations"></div>
+    <p class="dive-log__loading" data-dive-loading role="status">Loading the world map…</p>
+  </div>
+  <p class="dive-log__help" data-dive-help hidden>Drag to explore · Use + / − or pinch to zoom · Select a pin for the dive log</p>
+  <p class="dive-log__status" data-dive-status role="status" hidden></p>
+
+  <div class="dive-log__empty" data-dive-empty hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+    <div><strong>Nothing pinned just yet.</strong><p>Dive locations and memories will appear here as I add them.</p></div>
+  </div>
+
+  <div class="dive-log__places" data-dive-places hidden>
+    <h4>Places I've dived</h4>
+    <div class="dive-log__list" data-dive-list></div>
+  </div>
+
+  <noscript>
+    <style>.dive-log__map-frame { display: none; }</style>
+    <p>Enable JavaScript to explore the interactive map.</p>
+    {% for place in site.data.dives.locations %}
+    <details class="dive-log__place">
+      <summary>{{ place.location | escape }}{% if place.country %} · {{ place.country | escape }}{% endif %}</summary>
+      <div class="dive-log__place-body">
+        <p><strong>Dives logged:</strong> {{ place.dives | default: 'Not added yet' | escape }}</p>
+        <p><strong>Favourite dive site:</strong> {{ place.favourite_site | default: 'Still choosing' | escape }}</p>
+        <p><strong>Highlights</strong></p>
+        <ul>{% for highlight in place.highlights %}<li>{{ highlight | escape }}</li>{% endfor %}</ul>
+        <p><strong>Comments:</strong> {{ place.comments | escape }}</p>
+      </div>
+    </details>
+    {% else %}<p>Dive locations and memories will appear here as I add them.</p>{% endfor %}
+  </noscript>
+</section>

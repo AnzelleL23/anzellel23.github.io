@@ -1,0 +1,41 @@
+# YOUR PUBLIC DIVE LOG
+# The live map starts empty. To add your first place, delete `locations: []`
+# and uncomment the FIRST example block below, including its locations: line.
+# Replace the example values with your own.
+# Keep the two-space indentation. Put text in quotes; counts and coordinates
+# can be numbers. Use a different id for every location.
+# These are location summaries, so you can combine several trips to one place.
+
+locations: []
+
+# EXAMPLE ONLY — replace the values with your own before publishing.
+# locations:
+#   - id: tioman
+#     location: "Tioman Island"
+#     country: "Malaysia"
+#     latitude: 2.82
+#     longitude: 104.17
+#     dives: 0
+#     favourite_site: "Your favourite dive site"
+#     highlights:
+#       - "Something memorable you saw"
+#       - "Another highlight"
+#     comments: "A few words about the diving or your trip."
+#
+# Add another entry at the SAME indentation as the first one:
+#   - id: another-location
+#     location: "Another place"
+#     country: "Country name"
+#     latitude: 0.0
+#     longitude: 0.0
+#     dives: null
+#     favourite_site: ""
+#     highlights: []
+#     comments: ""
+#
+# Use null for dives if you have not added the count yet.
+# Coordinates must be latitude first, then longitude, in decimal degrees.
+# Negative latitude = south; negative longitude = west.
+# You can use a town/island's approximate centre rather than a precise dive site.
+# To write longer comments, replace the quoted string with | and indent each
+# following line two more spaces than comments:.

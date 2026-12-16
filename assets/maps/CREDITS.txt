@@ -1,0 +1,18 @@
+WORLD MAP DATA
+
+Natural Earth, 1:50m land polygons (ne_50m_land.geojson).
+Project: https://www.naturalearthdata.com/
+Source: https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_land.geojson
+Terms: https://www.naturalearthdata.com/about/terms-of-use/
+Retrieved: 16 December 2026.
+
+Natural Earth's vector and raster map data are in the public domain.
+This copy omits unused feature properties, rounds coordinates to four decimal
+places and uses compact JSON. It supplies a regional world overview rather
+than a street or satellite map.
+
+MAP VIEWER
+
+Leaflet 1.9.4: https://leafletjs.com/
+The bundled viewer is covered by the BSD 2-Clause license supplied in
+assets/vendor/leaflet/LICENSE.txt. No tile server is used.
