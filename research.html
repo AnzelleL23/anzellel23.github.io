@@ -1,0 +1,77 @@
+---
+layout: page
+title: Research
+permalink: /research/
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
+
+<div class="research-page">
+  <p class="research-lead">My research interests, publications, and the ideas behind my work.</p>
+
+  <nav class="research-jumps" aria-label="On this page">
+    <a href="#research-interests">Research interests <span aria-hidden="true">↓</span></a>
+    <a href="#research-publications">Publications <span aria-hidden="true">↓</span></a>
+  </nav>
+
+  <section class="research-section" aria-labelledby="research-interests">
+    <h2 class="research-section__title" id="research-interests">Research interests</h2>
+    <div class="research-topics">
+      {% for topic in site.data.research.topics %}
+      <article class="research-topic" aria-labelledby="topic-{{ topic.id | escape }}">
+        <div class="research-topic__top">
+          <span class="research-topic__short">{{ topic.short | escape }}</span>
+        </div>
+        <h3 id="topic-{{ topic.id | escape }}">{{ topic.title | escape }}</h3>
+        <div class="research-topic__intro">{{ topic.intro | markdownify }}</div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="research-section research-section--publications" aria-labelledby="research-publications">
+    <div class="research-section__heading">
+      <h2 class="research-section__title" id="research-publications">Publications</h2>
+      {% if site.data.research.publications.size > 0 %}
+      <span class="research-count">{{ site.data.research.publications.size }}</span>
+      {% endif %}
+    </div>
+    {% if site.data.research.publications.size > 0 %}
+    <div class="research-papers">
+      {% for paper in site.data.research.publications %}
+      <article class="research-paper" aria-labelledby="paper-title-{{ forloop.index }}">
+        <div class="research-paper__top">
+          {% if paper.topics.size > 0 %}
+          <ul class="research-paper__topics" aria-label="Research topics">
+            {% for tag in paper.topics %}<li>{{ tag | escape }}</li>{% endfor %}
+          </ul>
+          {% endif %}
+          {% if paper.year %}<span class="research-paper__year">{{ paper.year | escape }}</span>{% endif %}
+        </div>
+        <h3 class="research-paper__title" id="paper-title-{{ forloop.index }}">{{ paper.title | escape }}</h3>
+        {% if paper.authors %}<p class="research-paper__authors">{{ paper.authors | escape }}</p>{% endif %}
+        {% if paper.venue %}<p class="research-paper__venue">{{ paper.venue | escape }}</p>{% endif %}
+        {% if paper.summary %}<div class="research-paper__summary">{{ paper.summary | markdownify }}</div>{% endif %}
+        {% if paper.details %}
+        <details class="research-paper__details">
+          <summary>More about this work <span aria-hidden="true">+</span></summary>
+          <div class="research-paper__body">{{ paper.details | markdownify }}</div>
+        </details>
+        {% endif %}
+        {% if paper.links.size > 0 %}
+        <div class="research-paper__links" aria-label="Resources for this publication">
+          {% for link in paper.links %}
+          {% if link.url and link.label and link.url != '' %}
+          <a href="{{ link.url | relative_url | escape }}">{{ link.label | escape }} <span aria-hidden="true">↗</span></a>
+          {% endif %}
+          {% endfor %}
+        </div>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="research-wip">WIP</p>
+    {% endif %}
+  </section>
+</div>

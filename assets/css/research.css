@@ -1,0 +1,79 @@
+/* Scoped to the Research page. No external fonts or libraries required. */
+.research-page [hidden] { display: none !important; }
+.research-page {
+  --research-card: #fbfdff;
+  --research-tint: #f1f6ff;
+  --research-outline: #dfe8f4;
+  --research-chip: #edf3fd;
+  --research-chip-text: #42618a;
+}
+[data-theme="dark"] .research-page {
+  --research-card: #191f29;
+  --research-tint: #1b2a40;
+  --research-outline: #303f53;
+  --research-chip: #26364d;
+  --research-chip-text: #b7cdec;
+}
+.research-page .research-lead { margin: 0 0 1.2rem; color: var(--muted, #6b7280); font-size: 0.95rem; }
+.research-page .research-jumps { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 2.4rem; }
+.research-page .research-jumps a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--research-outline);
+  border-radius: 7px;
+  color: var(--fg, #2b2f36);
+  font-size: 0.8rem;
+}
+.research-page .research-jumps a:hover { background: var(--research-tint); text-decoration: none; }
+.research-page .research-jumps a span { color: var(--accent, #2563eb); }
+.research-page .research-section__title { margin: 0 0 1rem; font-size: 1.25rem; letter-spacing: -0.02em; scroll-margin-top: 6rem; }
+.research-page .research-topics { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.research-page .research-topic {
+  padding: 1.25rem;
+  border: 1px solid var(--research-outline);
+  border-radius: 13px;
+  background: linear-gradient(145deg, var(--research-tint), var(--research-card));
+}
+.research-page .research-topic__top { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; margin-bottom: 0.65rem; }
+.research-page .research-topic__short { font-size: 0.72rem; letter-spacing: 0.08em; font-weight: 700; color: var(--accent, #2563eb); }
+.research-page .research-topic h3 { margin: 0 0 0.6rem; font-size: 1.05rem; line-height: 1.4; letter-spacing: -0.015em; }
+.research-page .research-topic__intro { color: var(--muted, #6b7280); font-size: 0.88rem; line-height: 1.7; overflow-wrap: anywhere; }
+.research-page .research-topic__intro > :first-child { margin-top: 0; }
+.research-page .research-topic__intro > :last-child { margin-bottom: 0; }
+.research-page .research-section--publications { margin-top: 2.6rem; padding-top: 2rem; border-top: 1px solid var(--research-outline); }
+.research-page .research-section__heading { display: flex; align-items: center; gap: 0.65rem; margin-bottom: 1rem; }
+.research-page .research-section__heading .research-section__title { margin-bottom: 0; }
+.research-page .research-count { display: inline-flex; align-items: center; justify-content: center; min-width: 1.65rem; height: 1.65rem; padding: 0 0.4rem; border-radius: 6px; background: var(--research-chip); color: var(--research-chip-text); font-size: 0.75rem; }
+.research-page .research-papers { display: grid; gap: 1.1rem; }
+.research-page .research-paper { padding: 1.35rem; border: 1px solid var(--research-outline); border-radius: 12px; background: var(--research-card); }
+.research-page .research-paper__top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem 0.8rem; margin-bottom: 0.8rem; }
+.research-page .research-paper__topics { display: flex; flex-wrap: wrap; gap: 0.35rem; list-style: none; padding: 0; margin: 0; }
+.research-page .research-paper__topics li { background: var(--research-chip); color: var(--research-chip-text); border-radius: 5px; padding: 0.1rem 0.45rem; font-size: 0.7rem; }
+.research-page .research-paper__year { color: var(--muted, #6b7280); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+.research-page .research-paper__title { margin: 0 0 0.5rem; font-size: 1.1rem; line-height: 1.5; letter-spacing: -0.015em; overflow-wrap: anywhere; }
+.research-page .research-paper__authors { margin: 0; color: var(--muted, #6b7280); font-size: 0.82rem; }
+.research-page .research-paper__venue { margin: 0.25rem 0 0; color: var(--fg, #2b2f36); font-size: 0.82rem; font-weight: 500; }
+.research-page .research-paper__summary { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--research-outline); font-size: 0.9rem; line-height: 1.75; overflow-wrap: anywhere; }
+.research-page .research-paper__summary > :first-child { margin-top: 0; }
+.research-page .research-paper__summary > :last-child { margin-bottom: 0; }
+.research-page .research-paper__details { margin-top: 1rem; }
+.research-page .research-paper__details summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; cursor: pointer; list-style: none; font-size: 0.8rem; font-weight: 600; color: var(--accent, #2563eb); padding: 0.55rem 0; }
+.research-page .research-paper__details summary::-webkit-details-marker { display: none; }
+.research-page .research-paper__details summary span { font-size: 1.15rem; line-height: 1; }
+.research-page .research-paper__details[open] summary span { transform: rotate(45deg); }
+.research-page .research-paper__body { font-size: 0.88rem; line-height: 1.75; overflow-wrap: anywhere; }
+.research-page .research-paper__body > :last-child { margin-bottom: 0; }
+.research-page .research-paper__links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.research-page .research-paper__links:empty { display: none; }
+.research-page .research-paper__links a { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.3rem 0.65rem; border: 1px solid var(--research-outline); border-radius: 6px; font-size: 0.78rem; }
+.research-page .research-paper__links a:hover { text-decoration: none; background: var(--research-tint); }
+.research-page a:focus-visible, .research-page summary:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 4px; }
+@media (max-width: 600px) {
+  .research-page .research-topics { grid-template-columns: 1fr; }
+  .research-page .research-topic { padding: 1.1rem; }
+  .research-page .research-paper { padding: 1.1rem; }
+}
+
+.research-page .research-wip { margin: 0; color: var(--muted, #6b7280); font-size: 0.95rem; }

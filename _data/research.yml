@@ -1,0 +1,18 @@
+# Edit this file to update the Research page. Keep the indentation as shown.
+
+topics:
+  - id: optimal-transport
+    short: OT
+    title: Optimal Transport
+    intro: >-
+      A brief introduction to this topic is coming soon.
+
+  - id: mean-field-langevin-dynamics
+    short: MFLD
+    title: Mean-field Langevin Dynamics
+    intro: >-
+      A brief introduction to this topic is coming soon.
+
+# Add your publications in the order you want them displayed (newest first).
+# Replace the empty list below with entries like the example in RESEARCH-SETUP.txt.
+publications: []
