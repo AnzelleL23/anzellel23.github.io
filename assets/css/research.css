@@ -116,3 +116,28 @@
 .research-page .ot-illustration__legend span { width: 1.5rem; height: 0.45rem; border: 1px solid var(--ot-road-edge); background: var(--ot-road); }
 .research-page .ot-illustration figcaption { padding: 0.9rem 1rem; border-top: 1px solid var(--research-outline); color: var(--muted, #6b7280); font-size: 0.8rem; line-height: 1.75; }
 .research-page .ot-illustration figcaption strong { display: block; margin-bottom: 0.2rem; color: var(--fg, #2b2f36); font-weight: 600; }
+
+
+/* Mine and factory labels */
+.research-page .ot-illustration__labels strong {
+  font-size: 0.72rem;
+}
+
+/* Supply and demand labels */
+.research-page .ot-illustration__labels span {
+  font-size: 0.65rem;
+}
+
+/* Road legend */
+.research-page .ot-illustration__legend {
+  font-size: 0.65rem;
+}
+
+/* Caption below the illustration */
+.research-page .ot-illustration figcaption {
+  font-size: 0.72rem;
+}
+
+.research-page .ot-illustration figcaption strong {
+  font-size: inherit;
+}
