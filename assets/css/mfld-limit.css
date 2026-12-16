@@ -1,0 +1,65 @@
+/* Self-contained styles for the MFLD illustration. */
+.mfld-illustration {
+  --mfld-background: #f8fbff;
+  --mfld-border: #b9d7f4;
+  --mfld-particle: #edb747;
+  --mfld-density: #2989ce;
+  max-width: 640px;
+  margin: 1.2rem auto 0;
+  border: 1px solid var(--research-outline, #dfe8f4);
+  border-radius: 10px;
+  background: var(--mfld-background);
+  overflow: hidden;
+  font-family: inherit;
+}
+[data-theme="dark"] .mfld-illustration {
+  --mfld-background: #162235;
+  --mfld-border: #536e91;
+  --mfld-particle: #f1c66a;
+  --mfld-density: #70b9ef;
+}
+.mfld-illustration .mfld-stages {
+  --mfld-gap: clamp(0.8rem, 2vw, 1.5rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--mfld-gap);
+  padding: 1.1rem 1rem 0.85rem;
+}
+.mfld-illustration .mfld-stage { min-width: 0; }
+.mfld-illustration .mfld-stage__panel { position: relative; }
+.mfld-illustration .mfld-stage__panel svg { display: block; width: 100%; height: auto; }
+.mfld-illustration .mfld-stage__frame { fill: none; stroke: var(--mfld-border); }
+.mfld-illustration .mfld-stage__particle { fill: var(--mfld-particle); }
+.mfld-illustration .mfld-stage__density { fill: var(--mfld-density); }
+.mfld-illustration .mfld-stage__arrow {
+  position: absolute;
+  left: calc(100% + var(--mfld-gap) / 2);
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--muted, #6b7280);
+  font: inherit;
+  font-size: 0.95rem;
+  line-height: 1;
+}
+.mfld-illustration .mfld-stage__label {
+  margin: 0.6rem 0 0;
+  color: var(--fg, #2b2f36);
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+}
+.mfld-illustration figcaption {
+  padding: 0.85rem 1rem;
+  border-top: 1px solid var(--research-outline, #dfe8f4);
+  color: var(--muted, #6b7280);
+  font: inherit;
+  font-size: 0.72rem;
+  line-height: 1.75;
+}
+@media (max-width: 480px) {
+  .mfld-illustration .mfld-stages { padding: 0.8rem 0.6rem; }
+  .mfld-illustration .mfld-stage__label { font-size: 0.65rem; }
+  .mfld-illustration .mfld-stage__arrow { font-size: 0.8rem; }
+}

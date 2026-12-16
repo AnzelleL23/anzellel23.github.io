@@ -4,10 +4,10 @@ title: Research
 permalink: /research/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="research-page">
-  <p class="research-lead">Here's some information about what I am/ have been up to. On this page, you will find some background information on my research areas and more detailed explanations about my work.</p>
+  <p class="research-lead">My research interests, publications, and the ideas behind my work.</p>
 
   <nav class="research-jumps" aria-label="On this page">
     <a href="#research-interests">Research interests <span aria-hidden="true">↓</span></a>
@@ -26,6 +26,9 @@ permalink: /research/
         <div class="research-topic__intro">{{ topic.intro | markdownify }}</div>
         {% if topic.id == 'optimal-transport' %}
           {% include ot-transport.html %}
+        {% endif %}
+        {% if topic.id == 'mean-field-langevin-dynamics' %}
+          {% include mfld-limit.html %}
         {% endif %}
       </article>
       {% endfor %}
