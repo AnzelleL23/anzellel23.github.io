@@ -4,8 +4,7 @@
   if (!root) return;
   const find = name => root.querySelector(`[data-dive-${name}]`);
   const ui = Object.fromEntries(['map', 'reset', 'stats', 'locations', 'locations-label',
-    'count', 'countries', 'countries-label', 'loading', 'help', 'status', 'empty',
-    'places', 'list'].map(name => [name, find(name)]));
+    'count', 'countries', 'countries-label', 'loading', 'help', 'status'].map(name => [name, find(name)]));
 
   function element(tag, className, text) {
     const el = document.createElement(tag);
@@ -50,8 +49,6 @@
   ui.countries.textContent = String(countries.size);
   ui['countries-label'].textContent = countries.size === 1 ? 'country' : 'countries';
   ui.stats.hidden = false;
-  ui.empty.hidden = locations.length !== 0;
-  ui.places.hidden = locations.length === 0;
 
   function entryContent(place) {
     const body = element('div', 'dive-log__entry');
@@ -73,19 +70,6 @@
     return body;
   }
 
-  const cards = new Map();
-  for (const place of locations) {
-    const card = element('details', 'dive-log__place');
-    const summary = element('summary', '', place.location);
-    if (place.country) summary.append(element('span', 'dive-log__place-country', place.country));
-    const body = element('div', 'dive-log__place-body');
-    body.append(entryContent(place));
-    const show = element('button', 'dive-log__show', 'Show on map');
-    show.type = 'button'; show.hidden = true;
-    body.append(show); card.append(summary, body); ui.list.append(card);
-    cards.set(place.id, { card, show });
-  }
-
   function status(message) {
     ui.status.textContent = message;
     ui.status.hidden = !message;
@@ -93,7 +77,7 @@
   if (!window.L) {
     ui.loading.hidden = true;
     ui.map.classList.add('is-unavailable');
-    status('The interactive map is unavailable right now. Any saved dive logs are listed below.');
+    status('The interactive map is unavailable right now. Please try again later.');
     return;
   }
 
@@ -142,20 +126,6 @@
       maxWidth: 310, minWidth: 200, maxHeight: 245, autoPanPadding: [16, 16]
     });
     marker.getElement().setAttribute('aria-label', `Open dive log for ${place.location}`);
-    const { card, show } = cards.get(place.id);
-    marker.on('popupopen', () => {
-      cards.forEach(record => record.card.classList.remove('is-selected'));
-      card.classList.add('is-selected');
-      card.open = true;
-    });
-    marker.on('popupclose', () => card.classList.remove('is-selected'));
-    show.hidden = false;
-    show.addEventListener('click', () => {
-      map.setView(marker.getLatLng(), Math.max(map.getZoom(), 3.5), { animate: false });
-      marker.openPopup();
-      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      ui.map.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' });
-    });
     markers.set(place.id, marker);
   }
   if (markers.size) {
@@ -163,7 +133,7 @@
       { padding: [45, 45], maxZoom: 3.5, animate: false });
   }
   if (locations.some(place => !place.hasCoordinates)) {
-    status('Some locations are listed below but do not have a map pin yet.');
+    status('Some dive locations do not have valid map coordinates yet.');
   }
 
   const landStyle = () => {
@@ -198,7 +168,9 @@
         style: landStyle, interactive: false }).addTo(map);
       landLayer.bringToBack();
     } catch (_) {
-      status('The map background could not be loaded. You can still read any saved dive logs below.');
+      status(markers.size
+        ? 'The map background could not be loaded. You can still select the dive pins.'
+        : 'The map background could not be loaded. Please try again later.');
     } finally {
       clearTimeout(timeout);
       ui.loading.hidden = true;
