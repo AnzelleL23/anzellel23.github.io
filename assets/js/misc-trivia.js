@@ -130,7 +130,7 @@
     if (correct === 0) return 'A warm-up round! The only way from here is up.';
     if (fraction < 0.4) return 'A few new facts for your next pub quiz. Hope you learnt something interesting!';
     if (fraction < 0.6) return 'A solid start! There’s always another round to beat your score.';
-    if (fraction < 0.8) return 'Nice work! I’d save you a seat at a pub quiz.';
+    if (fraction < 0.8) return 'Nice work! It seems like you have a lot of random knowledge!';
     if (fraction < 1) return 'So close! I definitely wouldn’t want to go against you in a quiz.';
     return 'A clean sweep! Reach out to me if you are ever in Singapore for a pub quiz!';
   }
