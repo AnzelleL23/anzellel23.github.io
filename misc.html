@@ -22,12 +22,12 @@ permalink: /misc/
 
   <section class="misc-section" aria-labelledby="trivia">
     <h2 id="trivia">Trivia</h2>
-    <p class="misc-section-intro">Fancy a longer round? Pick a quiz below and see how you do.</p>
+    <p class="misc-section-intro">If the 5 questions quiz was not enough, try a longer one here!</p>
     {% include misc-trivia.html %}
 
     <section class="trivia-collections" aria-labelledby="trivia-collections-title">
       <h3 id="trivia-collections-title">Trivia collections</h3>
-      <p>Every so often, I put together a PDF of questions I’ve learnt or found interesting. You can find the collections here.</p>
+      <p>Every so often, I try to put together a PDF of questions I’ve learnt or found interesting. You can find the collections here.</p>
       {% assign shared_pdfs = site.data.trivia_collections.collections | sort: 'date' | reverse %}
       {% if shared_pdfs.size > 0 %}
       <ul class="trivia-collections__list">
@@ -50,7 +50,7 @@ permalink: /misc/
         {% endfor %}
       </ul>
       {% else %}
-      <p class="trivia-collections__empty">First collection coming soon.</p>
+      <p class="trivia-collections__empty">WIP</p>
       {% endif %}
     </section>
   </section>
