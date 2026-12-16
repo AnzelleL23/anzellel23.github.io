@@ -1,0 +1,129 @@
+/* Styles for the CV page only. Uses the site's existing light/dark theme. */
+.cv-timeline-page {
+  --cv-card: #fbfdff;
+  --cv-current: #f0f6ff;
+  --cv-outline: #dde7f3;
+  --cv-track: #d9e5f4;
+  --cv-date-bg: #edf3fc;
+  --cv-date-fg: #476284;
+  --cv-dot: #9bb1ce;
+}
+[data-theme="dark"] .cv-timeline-page {
+  --cv-card: #191e27;
+  --cv-current: #1b2a40;
+  --cv-outline: #303e51;
+  --cv-track: #354861;
+  --cv-date-bg: #25344a;
+  --cv-date-fg: #bbcee7;
+  --cv-dot: #7691b5;
+}
+.cv-timeline-page .cv-section { margin-top: 2.6rem; scroll-margin-top: 6rem; }
+.cv-timeline-page .cv-section:first-child { margin-top: 0.5rem; }
+.cv-timeline-page .cv-section__title {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 1.25rem;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+.cv-timeline-page .cv-section__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex: none;
+  border-radius: 11px;
+  background: var(--cv-date-bg);
+  color: var(--accent, #2563eb);
+}
+.cv-timeline-page .cv-section__icon svg { width: 21px; height: 21px; }
+.cv-timeline-page .cv-timeline {
+  position: relative;
+  list-style: none;
+  padding: 0 0 0 1.8rem;
+  margin: 0;
+}
+.cv-timeline-page .cv-timeline::before {
+  content: "";
+  position: absolute;
+  top: 1.35rem;
+  bottom: 1.35rem;
+  left: 0.35rem;
+  width: 1px;
+  background: var(--cv-track);
+}
+.cv-timeline-page .cv-entry {
+  position: relative;
+  margin: 0 0 0.9rem;
+  padding: 1.05rem 1.15rem;
+  border: 1px solid var(--cv-outline);
+  border-radius: 12px;
+  background: var(--cv-card);
+}
+.cv-timeline-page .cv-entry:last-child { margin-bottom: 0; }
+.cv-timeline-page .cv-entry::before {
+  content: "";
+  position: absolute;
+  left: -1.45rem;
+  top: 1.35rem;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  border: 3px solid var(--bg, #fff);
+  border-radius: 50%;
+  background: var(--cv-dot);
+  box-shadow: 0 0 0 1px var(--cv-track);
+  box-sizing: content-box;
+}
+.cv-timeline-page .cv-entry--current { background: var(--cv-current); }
+.cv-timeline-page .cv-entry--current::before { background: var(--accent, #2563eb); }
+.cv-timeline-page .cv-entry__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.8rem;
+}
+.cv-timeline-page .cv-entry__title {
+  flex: 1 1 16rem;
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.45;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+.cv-timeline-page .cv-entry__date {
+  display: inline-block;
+  margin: 0;
+  padding: 0.16rem 0.6rem;
+  border-radius: 6px;
+  background: var(--cv-date-bg);
+  color: var(--cv-date-fg);
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.cv-timeline-page .cv-entry__institution {
+  margin: 0.5rem 0 0;
+  color: var(--muted, #6b7280);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.cv-timeline-page .cv-entry__extra {
+  margin: 0.3rem 0 0;
+  color: var(--fg, #2b2f36);
+  font-size: 0.85rem;
+}
+.cv-timeline-page .cv-entry__details { font-size: 0.9rem; }
+.cv-timeline-page .cv-entry__details > :first-child { margin-top: 0.85rem; }
+.cv-timeline-page .cv-entry__details > :last-child { margin-bottom: 0; }
+@media (max-width: 520px) {
+  .cv-timeline-page .cv-timeline { padding-left: 1.4rem; }
+  .cv-timeline-page .cv-entry { padding: 0.9rem; }
+  .cv-timeline-page .cv-entry::before { left: -1.05rem; }
+  .cv-timeline-page .cv-entry__title { flex-basis: 100%; }
+  .cv-timeline-page .cv-section { margin-top: 2.1rem; }
+}
