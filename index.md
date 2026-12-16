@@ -11,7 +11,7 @@ My name is Anzelle and I am a Computer Science PhD student at the National Unive
 
 Before this, I graduated with a BSc in Data Science, with a second major in Economics, (also) from NUS. For my undergraduate thesis, I studied the effects of landscape modification and natural gradients on adaptive learning rate optimizers under the supervision of [Dr Michael Choi](https://www.yale-nus.edu.sg/faculty/michael-choi/).
 
-In my free time, I enjoy going to the gym, scuba diving, and attending pub quizzes. You can find more about my interests on my [Misc page]({{ '/misc/' | relative_url }}).
+In my free time, I enjoy going to the gym, scuba diving, and attending pub quizzes. You can find out more about my interests on my [Misc page]({{ '/misc/' | relative_url }}).
 
 Feel free to reach out via the links on the left for collaborations or discussions!
 
