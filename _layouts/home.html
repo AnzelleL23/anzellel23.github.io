@@ -1,9 +1,11 @@
 ---
 layout: default
 ---
-<div class="home">
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+
+<div class="home home-styled">
   {% include sidebar.html %}
-  <div class="home-content">
+  <article class="home-content">
     {{ content }}
-  </div>
+  </article>
 </div>

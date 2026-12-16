@@ -1,0 +1,132 @@
+/* Homepage formatting only. The text remains in index.md. */
+.home.home-styled {
+  --home-card: #fbfdff;
+  --home-tint: #f1f6ff;
+  --home-outline: #dfe8f4;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: start;
+  gap: 2.2rem;
+  padding: 2.5rem 0 4rem;
+}
+[data-theme="dark"] .home.home-styled {
+  --home-card: #191f29;
+  --home-tint: #1b2a40;
+  --home-outline: #303f53;
+}
+.home-styled > .sidebar {
+  position: sticky;
+  top: 5.25rem;
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--home-outline);
+  border-radius: 13px;
+  background: linear-gradient(160deg, var(--home-tint), var(--home-card));
+}
+.home-styled .sidebar .profile-photo {
+  width: 100%;
+  max-width: none;
+  margin: 0 0 1rem;
+  border: 1px solid var(--home-outline);
+}
+.home-styled .sidebar .profile-photo.placeholder {
+  font-size: 2.75rem;
+  background: var(--bg, #fff);
+}
+.home-styled .sidebar .profile-name { letter-spacing: -0.025em; line-height: 1.35; }
+.home-styled .sidebar .profile-title { line-height: 1.6; margin-bottom: 0; }
+.home-styled .sidebar .profile-links {
+  margin-top: 1rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--home-outline);
+}
+.home-styled .sidebar .profile-links li { gap: 0.5rem; padding: 0.3rem 0; }
+.home-styled .sidebar .profile-links .icon { width: 1.1rem; }
+.home-styled > .home-content {
+  min-width: 0;
+  padding: 1.5rem;
+  border: 1px solid var(--home-outline);
+  border-radius: 13px;
+  background: var(--home-card);
+  font-size: 0.93rem;
+  line-height: 1.85;
+}
+.home-styled .home-content > h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+.home-styled .home-content > h1 + p {
+  margin: 0 0 1.9rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--muted, #6b7280);
+}
+.home-styled .home-content > h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 1.8rem 0 0.8rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+.home-styled .home-content > h2::before {
+  content: "";
+  width: 3px;
+  height: 1rem;
+  flex: none;
+  border-radius: 2px;
+  background: var(--accent, #2563eb);
+}
+.home-styled .home-content > p { margin: 0 0 1rem; overflow-wrap: anywhere; }
+.home-styled .home-content > hr {
+  margin: 2rem 0;
+  border: 0;
+  border-top: 1px solid var(--home-outline);
+}
+.home-styled .home-content .trivia-break {
+  margin-top: 0;
+  padding: 1.15rem;
+  border-color: var(--home-outline);
+  border-radius: 12px;
+  line-height: 1.7;
+}
+.home-styled .home-content .trivia-break__intro { line-height: 1.75; }
+.home-styled .home-content .trivia-break__question { font-size: 0.95rem; line-height: 1.65; }
+.home-styled .home-content a:focus-visible,
+.home-styled .sidebar a:focus-visible {
+  outline: 2px solid var(--accent, #2563eb);
+  outline-offset: 3px;
+}
+@media (max-width: 820px) {
+  .home.home-styled { grid-template-columns: 1fr; gap: 1.4rem; padding-top: 2.5rem; }
+  .home-styled > .sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    column-gap: 1rem;
+    align-items: center;
+  }
+  .home-styled .sidebar .profile-photo {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: 88px;
+    height: 88px;
+    margin: 0;
+  }
+  .home-styled .sidebar .profile-photo.placeholder { font-size: 2rem; }
+  .home-styled .sidebar .profile-name { grid-column: 2; align-self: end; margin: 0; }
+  .home-styled .sidebar .profile-title { grid-column: 2; align-self: start; margin: 0.3rem 0 0; }
+  .home-styled .sidebar .profile-links {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 1.2rem;
+    margin-top: 0.9rem;
+  }
+}
+@media (max-width: 520px) {
+  .home-styled > .home-content { padding: 1.1rem; }
+  .home-styled .home-content .trivia-break { padding: 1rem; }
+}
