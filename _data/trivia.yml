@@ -1613,33 +1613,19 @@
   answer: "Mesopotamia"
   explanation: "Gilgamesh was associated with the city of Uruk. The epic explores friendship, grief and the search for lasting life."
 
-- id: lit_gita
-  category: Literature
-  question: "The Bhagavad Gita forms part of which larger Indian epic?"
-  options: ["Shahnameh", "Iliad", "Mahabharata", "Ramayana"]
-  answer: "Mahabharata"
-  explanation: "The Gita centres on a dialogue between Krishna and Arjuna before a battle. It is one section of the much larger Mahabharata."
-
 - id: lit_monkey_king
   category: Literature
   question: "Sun Wukong, the Monkey King, is a central figure in which Chinese novel?"
   options: ["Romance of the Three Kingdoms", "Journey to the West", "Dream of the Red Chamber", "Water Margin"]
   answer: "Journey to the West"
-  explanation: "Sun Wukong accompanies the monk Tang Sanzang on a pilgrimage. His magical staff can change size."
-
-- id: lit_genji
-  category: Literature
-  question: "The Tale of Genji is traditionally attributed to which Japanese writer?"
-  options: ["Higuchi Ichiyō", "Sei Shōnagon", "Murasaki Shikibu", "Yosano Akiko"]
-  answer: "Murasaki Shikibu"
-  explanation: "Murasaki wrote in Japan's Heian period. The novel depicts courtly relationships and the passage of time."
+  explanation: "Sun Wukong accompanies the monk Tang Sanzang on a pilgrimage."
 
 - id: lit_scheherazade
   category: Literature
   question: "Which storyteller delays her execution by telling stories in One Thousand and One Nights?"
   options: ["Antigone", "Scheherazade", "Dido", "Penelope"]
   answer: "Scheherazade"
-  explanation: "She leaves stories unfinished so the king will want to hear more. The collection uses stories within stories."
+  explanation: "She leaves stories unfinished so the king will want to hear more. She is the narrator behind famous stories e.g., Aladdin, Sinbad the Sailor, and Ali Baba."
 
 - id: lit_ovid
   category: Literature
@@ -1655,6 +1641,13 @@
   answer: "Virgil"
   explanation: "Virgil also guides Dante through most of Purgatory. Beatrice later takes over as a guide towards Paradise."
 
+  - id: lit_dante_level_hell
+  category: Literature
+  question: "In Dante's Inferno, what is the second level of Hell?"
+  options: ["Gluttony", "Wrath", "Lust", "Limbo"]
+  answer: "Lust"
+  explanation: "Limbo is the first level, Gluttony is the third and Wrath is the fifth."
+
 # MUSIC — 62 additional questions
 
 - id: mus_oboe_tuning
@@ -1663,20 +1656,6 @@
   options: ["Trombone", "Oboe", "Harp", "Timpani"]
   answer: "Oboe"
   explanation: "The oboe usually sounds an A for the orchestra to tune to. Its clear, penetrating tone is easy for other players to hear."
-
-- id: mus_bassoon_reed
-  category: Music
-  question: "A bassoon produces sound using what type of reed?"
-  options: ["Single reed", "No reed", "Double reed", "Metal reed plate"]
-  answer: "Double reed"
-  explanation: "Two thin pieces of cane vibrate against each other. The oboe is another orchestral double-reed instrument."
-
-- id: mus_clarinet_reed
-  category: Music
-  question: "Which of these instruments normally uses a single reed?"
-  options: ["Flute", "Oboe", "Clarinet", "Bassoon"]
-  answer: "Clarinet"
-  explanation: "A clarinet's reed vibrates against its mouthpiece. Flutes produce sound by directing air across an edge instead."
 
 - id: mus_saxophone_family
   category: Music
@@ -1692,20 +1671,6 @@
   answer: "Plucking"
   explanation: "The player plucks the strings with the fingers. A concert pedal harp uses pedals to change the pitches available."
 
-- id: mus_trombone
-  category: Music
-  question: "Which orchestral brass instrument is especially associated with changing pitch using a long slide?"
-  options: ["Tuba", "French horn", "Trombone", "Trumpet"]
-  answer: "Trombone"
-  explanation: "The slide changes the length of the air column. Other brass instruments commonly use valves for that purpose."
-
-- id: mus_timpani
-  category: Music
-  question: "Which percussion instruments are also called kettledrums?"
-  options: ["Cymbals", "Castanets", "Bongos", "Timpani"]
-  answer: "Timpani"
-  explanation: "Timpani have a drumhead stretched over a bowl-shaped body. Unlike many drums, they are tuned to definite pitches."
-
 - id: mus_glockenspiel
   category: Music
   question: "The bars of a glockenspiel are usually made of what?"
@@ -1720,33 +1685,12 @@
   answer: "India"
   explanation: "A sitar has strings that are played directly and others that resonate sympathetically. These help create its distinctive ringing sound."
 
-- id: mus_tabla
-  category: Music
-  question: "A tabla set usually consists of how many hand drums?"
-  options: ["One", "Five", "Three", "Two"]
-  answer: "Two"
-  explanation: "The two drums differ in size and pitch. Players use finger and hand techniques to create a wide variety of sounds."
-
 - id: mus_gamelan
   category: Music
   question: "Gamelan ensembles are especially associated with which country?"
   options: ["Norway", "Indonesia", "Morocco", "Peru"]
   answer: "Indonesia"
   explanation: "Gamelan music features instruments such as gongs and metallophones. Traditions in Java and Bali have distinctive styles."
-
-- id: mus_didgeridoo
-  category: Music
-  question: "The didgeridoo is a traditional instrument associated with Indigenous peoples of which country?"
-  options: ["Canada", "Mongolia", "Australia", "Brazil"]
-  answer: "Australia"
-  explanation: "It is especially associated with Aboriginal peoples of northern Australia. Circular breathing can sustain its continuous drone."
-
-- id: mus_shamisen
-  category: Music
-  question: "The shamisen is a traditional three-stringed instrument from which country?"
-  options: ["Japan", "Vietnam", "China", "Thailand"]
-  answer: "Japan"
-  explanation: "The shamisen has a long neck and a skin-covered body. It is often played with a large plectrum called a bachi."
 
 - id: mus_erhu
   category: Music
@@ -1755,152 +1699,12 @@
   answer: "Two"
   explanation: "The erhu is a Chinese bowed instrument. Its bow hair runs between the two strings."
 
-- id: mus_bandoneon
-  category: Music
-  question: "The bandoneon is strongly associated with which dance-music tradition?"
-  options: ["Irish jig", "Viennese waltz", "Polish polonaise", "Argentine tango"]
-  answer: "Argentine tango"
-  explanation: "The bandoneon is a button-operated free-reed instrument. It originated in Germany before becoming central to tango music."
-
-- id: mus_kora
-  category: Music
-  question: "The kora is a traditional string instrument most closely associated with which region?"
-  options: ["West Africa", "East Asia", "Northern Europe", "Central America"]
-  answer: "West Africa"
-  explanation: "The kora combines features often compared with a harp and a lute. Its resonating body is traditionally made from a large calabash."
-
-- id: mus_balalaika
-  category: Music
-  question: "Which instrument is known for its triangular body?"
-  options: ["Oboe", "Cello", "Mandolin", "Balalaika"]
-  answer: "Balalaika"
-  explanation: "The balalaika is associated with Russian folk music. The familiar prima balalaika has three strings."
-
 - id: mus_ukulele
   category: Music
   question: "The ukulele developed in Hawaii from instruments brought mainly by immigrants from where?"
   options: ["Portugal", "Japan", "India", "Norway"]
   answer: "Portugal"
   explanation: "Portuguese immigrants brought small guitar-like instruments to Hawaii. Local musicians developed these into the ukulele."
-
-- id: mus_kind_blue
-  category: Music
-  question: "Which jazz musician led the recording of the album Kind of Blue?"
-  options: ["Charlie Parker", "Dizzy Gillespie", "Duke Ellington", "Miles Davis"]
-  answer: "Miles Davis"
-  explanation: "The 1959 album is a landmark of modal jazz. Its players included John Coltrane and Bill Evans."
-
-- id: mus_accordion
-  category: Music
-  question: "Which part of an accordion is expanded and compressed to move air through it?"
-  options: ["Bellows", "Bridge", "Reed case lid", "Bow"]
-  answer: "Bellows"
-  explanation: "The bellows push or pull air through reeds. Buttons or keys select the notes that sound."
-
-- id: mus_adagio
-  category: Music
-  question: "What does the tempo marking adagio generally mean?"
-  options: ["Gradually louder", "Slowly", "Very quickly", "Play twice"]
-  answer: "Slowly"
-  explanation: "Adagio asks for a slow pace. Tempo words guide speed, while dynamic markings guide loudness."
-
-- id: mus_allegro
-  category: Music
-  question: "What does allegro usually indicate in a musical score?"
-  options: ["A gradually falling pitch", "A fast, lively tempo", "Complete silence", "Only one instrument may play"]
-  answer: "A fast, lively tempo"
-  explanation: "The Italian word suggests cheerfulness or liveliness. In a score, it normally calls for a brisk tempo."
-
-- id: mus_pizzicato
-  category: Music
-  question: "What should a string player do when a passage is marked pizzicato?"
-  options: ["Play without touching the strings", "Pluck the strings", "Use the bow normally", "Strike the instrument's body"]
-  answer: "Pluck the strings"
-  explanation: "Pizzicato changes the sound from sustained bowing to short plucked notes. A later arco marking tells the player to resume bowing."
-
-- id: mus_arco
-  category: Music
-  question: "After a pizzicato passage, what does arco tell a violinist to do?"
-  options: ["Use the bow again", "Stop playing", "Play an octave lower", "Change instruments"]
-  answer: "Use the bow again"
-  explanation: "Arco is Italian for 'bow'. It cancels plucking and restores the usual bowed technique."
-
-- id: mus_forte
-  category: Music
-  question: "In musical dynamics, what does forte mean?"
-  options: ["Loud", "Detached", "Slow", "Soft"]
-  answer: "Loud"
-  explanation: "Forte is commonly abbreviated f. Tempo and loudness are separate: a passage can be both slow and loud."
-
-- id: mus_piano_dynamic
-  category: Music
-  question: "Apart from naming an instrument, what does piano mean in a musical score?"
-  options: ["An octave higher", "Softly", "Quickly", "With a mute"]
-  answer: "Softly"
-  explanation: "Piano is abbreviated p. The instrument's fuller name, pianoforte, refers to its ability to play both softly and loudly."
-
-- id: mus_staccato
-  category: Music
-  question: "A staccato instruction generally asks for notes to be played how?"
-  options: ["Short and detached", "As loudly as possible", "Smoothly connected", "With a continuous slide"]
-  answer: "Short and detached"
-  explanation: "Staccato is often shown with dots above or below notes. It contrasts with the connected style called legato."
-
-- id: mus_legato
-  category: Music
-  question: "What does legato mean?"
-  options: ["Gradually faster", "Suddenly silent", "Short and detached", "Smoothly connected"]
-  answer: "Smoothly connected"
-  explanation: "Legato asks players to connect successive notes smoothly. The exact technique depends on the instrument."
-
-- id: mus_diminuendo
-  category: Music
-  question: "A diminuendo tells a musician to do what?"
-  options: ["Repeat the previous section", "Play at half speed", "Gradually get louder", "Gradually get softer"]
-  answer: "Gradually get softer"
-  explanation: "Diminuendo concerns loudness rather than tempo. Decrescendo is often used for the same general instruction."
-
-- id: mus_fermata
-  category: Music
-  question: "What does a fermata usually indicate?"
-  options: ["Play every note twice", "Hold a note or rest longer", "Move up a semitone", "Skip to the ending immediately"]
-  answer: "Hold a note or rest longer"
-  explanation: "The curved symbol with a dot allows extra duration. Exactly how long to hold it depends on the performance."
-
-- id: mus_rest
-  category: Music
-  question: "In musical notation, what does a rest indicate?"
-  options: ["The end of every piece", "A measured period of silence", "A change of instrument", "A note without a fixed pitch"]
-  answer: "A measured period of silence"
-  explanation: "Rests have durations, just as notes do. Silence is part of the rhythm rather than a gap outside the music."
-
-- id: mus_treble_clef
-  category: Music
-  question: "The treble clef is also known by which letter name?"
-  options: ["G clef", "D clef", "C clef", "F clef"]
-  answer: "G clef"
-  explanation: "Its spiral curls around the line representing G above middle C. That reference helps identify the other staff positions."
-
-- id: mus_bass_clef
-  category: Music
-  question: "The bass clef is also known as which clef?"
-  options: ["A clef", "G clef", "E clef", "F clef"]
-  answer: "F clef"
-  explanation: "Its two dots sit on either side of the F line. It is commonly used for lower-pitched instruments and the pianist's left hand."
-
-- id: mus_octave_ratio
-  category: Music
-  question: "A note one octave above another has approximately what frequency relationship to it?"
-  options: ["Twice the frequency", "Half the frequency", "Three times the frequency", "The same frequency"]
-  answer: "Twice the frequency"
-  explanation: "An octave corresponds to a 2:1 frequency ratio. The notes have different pitches but share a note name."
-
-- id: mus_fifth_interval
-  category: Music
-  question: "In the C major scale, the interval from C up to G is what?"
-  options: ["Perfect fourth", "Major seventh", "Perfect fifth", "Major third"]
-  answer: "Perfect fifth"
-  explanation: "Count the scale notes C, D, E, F, G to get five. The interval's quality is called perfect."
 
 - id: mus_chromatic
   category: Music
@@ -1923,13 +1727,6 @@
   answer: "One semitone"
   explanation: "On a piano, C sharp is one key to the right of C. A sharp does not always mean playing a black key."
 
-- id: mus_enharmonic
-  category: Music
-  question: "On an equal-tempered piano, which note sounds the same pitch as C sharp?"
-  options: ["B flat", "D flat", "D sharp", "E flat"]
-  answer: "D flat"
-  explanation: "C sharp and D flat are enharmonic equivalents. Their spelling can still matter when explaining harmony and notation."
-
 - id: mus_bpm
   category: Music
   question: "In a tempo marking, what does BPM stand for?"
@@ -1943,62 +1740,6 @@
   options: ["Ludwig van Beethoven", "Gustav Mahler", "Johannes Brahms", "Antonín Dvořák"]
   answer: "Ludwig van Beethoven"
   explanation: "Beethoven introduces voices in the final movement. The words are based on Friedrich Schiller's poem."
-
-- id: mus_magic_flute
-  category: Music
-  question: "Who composed the opera The Magic Flute?"
-  options: ["Wolfgang Amadeus Mozart", "Giacomo Puccini", "Richard Wagner", "Giuseppe Verdi"]
-  answer: "Wolfgang Amadeus Mozart"
-  explanation: "The opera includes the demanding Queen of the Night arias. It combines spoken dialogue with sung music."
-
-- id: mus_brandenburg
-  category: Music
-  question: "Who composed the Brandenburg Concertos?"
-  options: ["Johann Sebastian Bach", "Antonio Vivaldi", "George Frideric Handel", "Joseph Haydn"]
-  answer: "Johann Sebastian Bach"
-  explanation: "The six concertos use different combinations of instruments. Bach dedicated them to the Margrave of Brandenburg."
-
-- id: mus_messiah
-  category: Music
-  question: "The Hallelujah chorus belongs to which work by Handel?"
-  options: ["Messiah", "Music for the Royal Fireworks", "Water Music", "Judas Maccabaeus"]
-  answer: "Messiah"
-  explanation: "Messiah is an oratorio, a large vocal work usually performed without theatrical staging. It is not an opera."
-
-- id: mus_clair_lune
-  category: Music
-  question: "Who composed the piano piece Clair de lune from Suite bergamasque?"
-  options: ["Gabriel Fauré", "Claude Debussy", "Maurice Ravel", "Erik Satie"]
-  answer: "Claude Debussy"
-  explanation: "The title means 'moonlight'. Debussy's piece is one movement of a larger piano suite."
-
-- id: mus_bolero
-  category: Music
-  question: "Which composer wrote the orchestral work Boléro?"
-  options: ["Camille Saint-Saëns", "Claude Debussy", "Hector Berlioz", "Maurice Ravel"]
-  answer: "Maurice Ravel"
-  explanation: "Boléro repeats a steady rhythmic pattern while its orchestration and volume build. The changing instrumental colours do much of the work."
-
-- id: mus_rite_spring
-  category: Music
-  question: "The Rite of Spring was composed by whom?"
-  options: ["Igor Stravinsky", "Sergei Rachmaninoff", "Dmitri Shostakovich", "Sergei Prokofiev"]
-  answer: "Igor Stravinsky"
-  explanation: "The ballet premiered in Paris in 1913. Its forceful rhythms and unusual musical language became landmarks of twentieth-century music."
-
-- id: mus_swan
-  category: Music
-  question: "The Swan is a movement from which suite?"
-  options: ["Peer Gynt", "The Carnival of the Animals", "The Planets", "Pictures at an Exhibition"]
-  answer: "The Carnival of the Animals"
-  explanation: "Saint-Saëns gives the flowing melody to a solo cello. The suite portrays animals through different musical characters."
-
-- id: mus_holst
-  category: Music
-  question: "Which composer wrote The Planets suite?"
-  options: ["Edward Elgar", "Gustav Holst", "Benjamin Britten", "Ralph Vaughan Williams"]
-  answer: "Gustav Holst"
-  explanation: "The movements reflect astrological characters rather than a scientific tour of the Solar System. Earth is not included."
 
 - id: mus_chopin
   category: Music
@@ -2028,6 +1769,181 @@
   answer: "Fleetwood Mac"
   explanation: "Rumours includes Dreams and Go Your Own Way. Its recording took place amid major tensions in the members' personal relationships."
 
+- id: mus_pop_taylor_eras
+  category: Music
+  question: "Which artist launched The Eras Tour in 2023?"
+  options: ["Taylor Swift", "Beyoncé", "Ariana Grande", "Katy Perry"]
+  answer: "Taylor Swift"
+  explanation: "The tour celebrated different stages of Swift's career, with sections devoted to several of her albums."
+
+- id: mus_pop_beyonce_group
+  category: Music
+  question: "Before her solo career, Beyoncé was a member of which group?"
+  options: ["TLC", "Destiny's Child", "The Pussycat Dolls", "Sugababes"]
+  answer: "Destiny's Child"
+  explanation: "The group's best-known trio consisted of Beyoncé, Kelly Rowland and Michelle Williams. Their hits include Survivor and Say My Name."
+
+- id: mus_pop_harry_styles_group
+  category: Music
+  question: "Harry Styles first became internationally famous as a member of which boy band?"
+  options: ["Westlife", "The Wanted", "One Direction", "Backstreet Boys"]
+  answer: "One Direction"
+  explanation: "One Direction formed on the British version of The X Factor in 2010. Its members initially auditioned as solo contestants."
+
+- id: mus_pop_olivia_debut
+  category: Music
+  question: "What is the title of Olivia Rodrigo's 2021 debut album?"
+  options: ["Sweetener", "Melodrama", "GUTS", "SOUR"]
+  answer: "SOUR"
+  explanation: "SOUR includes drivers license, deja vu and good 4 u. Rodrigo followed it with GUTS in 2023."
+
+- id: mus_pop_billie_brother
+  category: Music
+  question: "Billie Eilish frequently writes and records music with her brother. What is his professional name?"
+  options: ["FINNEAS", "Jack Antonoff", "Mark Ronson", "Max Martin"]
+  answer: "FINNEAS"
+  explanation: "Finneas O'Connell is both her brother and a close musical collaborator. He also releases music as a solo artist."
+
+- id: mus_pop_gaga_name
+  category: Music
+  question: "Which singer was born Stefani Germanotta?"
+  options: ["Madonna", "Lady Gaga", "Lana Del Rey", "Pink"]
+  answer: "Lady Gaga"
+  explanation: "Lady Gaga released her debut album The Fame in 2008. It includes the breakthrough singles Just Dance and Poker Face."
+
+- id: mus_pop_silk_sonic
+  category: Music
+  question: "Bruno Mars and Anderson .Paak formed which musical duo?"
+  options: ["Outkast", "The Chainsmokers", "Silk Sonic", "Disclosure"]
+  answer: "Silk Sonic"
+  explanation: "The duo released Leave the Door Open in 2021. Their music draws heavily on soul and funk sounds from earlier decades."
+
+- id: mus_pop_blinding_lights
+  category: Music
+  question: "Who released Blinding Lights in 2019?"
+  options: ["Drake", "Post Malone", "Bruno Mars", "The Weeknd"]
+  answer: "The Weeknd"
+  explanation: "The song later appeared on After Hours. Its synthesisers and driving beat give it a strong 1980s-inspired sound."
+
+- id: mus_pop_dua_album
+  category: Music
+  question: "Don't Start Now and Levitating appear on which Dua Lipa album?"
+  options: ["Future Nostalgia", "Radical Optimism", "Dua Lipa", "Club Renaissance"]
+  answer: "Future Nostalgia"
+  explanation: "Released in 2020, Future Nostalgia mixes contemporary pop with disco and funk influences. The title captures that combination of old and new."
+
+- id: mus_pop_umbrella
+  category: Music
+  question: "Which singer released Umbrella, featuring Jay-Z, in 2007?"
+  options: ["Ciara", "Rihanna", "Beyoncé", "Alicia Keys"]
+  answer: "Rihanna"
+  explanation: "Umbrella appeared on Good Girl Gone Bad. Its rain-themed music video became one of Rihanna's signature visuals."
+
+- id: mus_pop_waka_waka
+  category: Music
+  question: "Which Colombian singer performed Waka Waka (This Time for Africa), an official song of the 2010 FIFA World Cup?"
+  options: ["Jennifer Lopez", "Gloria Estefan", "Shakira", "Christina Aguilera"]
+  answer: "Shakira"
+  explanation: "The recording also features the South African band Freshlyground. The 2010 tournament was hosted by South Africa."
+
+- id: mus_pop_espresso
+  category: Music
+  question: "Which coffee drink shares its name with a 2024 Sabrina Carpenter single?"
+  options: ["Cappuccino", "Latte", "Mocha", "Espresso"]
+  answer: "Espresso"
+  explanation: "Espresso also appears on Carpenter's album Short n' Sweet. Its title provides the central coffee-related metaphor of the song."
+
+- id: mus_pop_hot_to_go
+  category: Music
+  question: "Which artist released HOT TO GO!, known for a dance that spells out its title?"
+  options: ["Chappell Roan", "Sabrina Carpenter", "Olivia Rodrigo", "Tate McRae"]
+  answer: "Chappell Roan"
+  explanation: "The song appears on The Rise and Fall of a Midwest Princess. Its letter-shaped arm movements make it especially suited to audience participation."
+
+- id: mus_pop_brat_cover
+  category: Music
+  question: "The original cover of Charli xcx's 2024 album Brat is dominated by which colour?"
+  options: ["Hot pink", "Bright green", "Deep purple", "Sky blue"]
+  answer: "Bright green"
+  explanation: "The minimalist cover places blurred black lettering on a vivid green background. That distinctive colour became closely associated with the album."
+
+- id: mus_pop_sheeran_divide
+  category: Music
+  question: "Which mathematical symbol titles Ed Sheeran's 2017 album containing Shape of You?"
+  options: ["+ (plus)", "× (multiply)", "÷ (divide)", "= (equals)"]
+  answer: "÷ (divide)"
+  explanation: "The album is read as Divide and also includes Castle on the Hill. Several of Sheeran's album titles use mathematical symbols."
+
+- id: mus_pop_ariana_tv
+  category: Music
+  question: "Ariana Grande played Cat Valentine in which Nickelodeon series?"
+  options: ["iCarly", "Zoey 101", "Big Time Rush", "Victorious"]
+  answer: "Victorious"
+  explanation: "Grande later played the same character in Sam & Cat. The spin-off paired Cat with Sam Puckett from iCarly."
+
+- id: mus_pop_miley_character
+  category: Music
+  question: "Miley Cyrus played which fictional pop star on Disney Channel?"
+  options: ["Hannah Montana", "Lizzie McGuire", "Alex Russo", "London Tipton"]
+  answer: "Hannah Montana"
+  explanation: "The character's everyday identity was Miley Stewart. The series followed her attempts to balance ordinary teenage life with a secret music career."
+
+- id: mus_pop_bieber_platform
+  category: Music
+  question: "Justin Bieber first attracted attention through singing videos on which platform?"
+  options: ["TikTok", "YouTube", "Vine", "Spotify"]
+  answer: "YouTube"
+  explanation: "Videos of Bieber performing covers helped launch his career. His debut EP, My World, was released in 2009."
+
+- id: mus_pop_adele_hello
+  category: Music
+  question: "Adele's 2015 single Hello appeared on which album?"
+  options: ["19", "21", "25", "30"]
+  answer: "25"
+  explanation: "Hello was the lead single from Adele's third studio album. Its video famously features a flip phone."
+
+- id: mus_pop_katy_hits
+  category: Music
+  question: "Firework and Roar are hits by which artist?"
+  options: ["Kesha", "Pink", "Kelly Clarkson", "Katy Perry"]
+  answer: "Katy Perry"
+  explanation: "Firework appears on Teenage Dream, while Roar appears on Prism. Both songs use uplifting messages about confidence and self-expression."
+
+- id: mus_pop_britney_debut
+  category: Music
+  question: "Which singer released ...Baby One More Time as her debut single in 1998?"
+  options: ["Britney Spears", "Christina Aguilera", "Jessica Simpson", "Mandy Moore"]
+  answer: "Britney Spears"
+  explanation: "Its school-themed music video became a defining image of late-1990s pop. Spears's debut album used the same title."
+
+- id: mus_pop_posh_spice
+  category: Music
+  question: "Which Spice Girls nickname belonged to Victoria Beckham?"
+  options: ["Sporty Spice", "Posh Spice", "Ginger Spice", "Baby Spice"]
+  answer: "Posh Spice"
+  explanation: "Each of the five members had a distinctive nickname. Victoria later built a career in fashion design."
+
+- id: mus_pop_timberlake_group
+  category: Music
+  question: "Justin Timberlake was a member of which boy band?"
+  options: ["Backstreet Boys", "Westlife", "NSYNC", "98 Degrees"]
+  answer: "NSYNC"
+  explanation: "NSYNC's hits include Bye Bye Bye and It's Gonna Be Me. Timberlake later released solo albums including Justified and FutureSex/LoveSounds."
+
+- id: mus_pop_blackpink_debut
+  category: Music
+  question: "Jisoo, Jennie, Rosé and Lisa debuted together in 2016 as which group?"
+  options: ["TWICE", "Red Velvet", "MAMAMOO", "BLACKPINK"]
+  answer: "BLACKPINK"
+  explanation: "BLACKPINK debuted with songs including Whistle and BOOMBAYAH. The four members have also pursued individual music projects."
+
+- id: mus_pop_gangnam_dance
+  category: Music
+  question: "The signature dance in PSY's Gangnam Style video imitates which activity?"
+  options: ["Horse riding", "Swimming", "Boxing", "Skiing"]
+  answer: "Horse riding"
+  explanation: "The bouncing movement and imaginary reins became an international dance craze. Gangnam is a district of Seoul, South Korea."
+  
 - id: mus_ziggy
   category: Music
   question: "Which musician created the Ziggy Stardust persona?"
@@ -2056,13 +1972,6 @@
   answer: "Harmonica"
   explanation: "Wonder's harmonica playing appears on his own recordings and other artists' songs. The instrument uses small vibrating metal reeds."
 
-- id: mus_nina_instrument
-  category: Music
-  question: "Nina Simone was a singer and a highly skilled player of which instrument?"
-  options: ["Harp", "Piano", "Violin", "Trumpet"]
-  answer: "Piano"
-  explanation: "Simone trained in classical piano from childhood. Her performances drew on classical music, jazz, blues and other traditions."
-
 - id: mus_bts_origin
   category: Music
   question: "The group BTS originated in which country?"
@@ -2072,7 +1981,7 @@
 
 - id: mus_folklore
   category: Music
-  question: "Which artist released the album folklore in 2020?"
+  question: "Which artist released the album Folklore in 2020?"
   options: ["Adele", "Lorde", "Taylor Swift", "Lana Del Rey"]
   answer: "Taylor Swift"
   explanation: "The album includes cardigan and exile. Its subdued production marked a shift from Swift's preceding pop album, Lover."
@@ -2128,6 +2037,76 @@
   answer: "Jiji"
   explanation: "Jiji accompanies Kiki as she begins an independent life. Kiki uses her flying ability to run a delivery business."
 
+- id: mov_pop_barbie_actor
+  category: Movies
+  question: "Who plays the main Barbie in the 2023 film Barbie?"
+  options: ["Margot Robbie", "Emma Stone", "Florence Pugh", "Anya Taylor-Joy"]
+  answer: "Margot Robbie"
+  explanation: "Ryan Gosling plays Ken, while Greta Gerwig directed the film. Several other actors portray different Barbies and Kens."
+
+- id: mov_pop_oppenheimer_actor
+  category: Movies
+  question: "Who plays J. Robert Oppenheimer in Christopher Nolan's 2023 film?"
+  options: ["Christian Bale", "Cillian Murphy", "Benedict Cumberbatch", "Tom Hardy"]
+  answer: "Cillian Murphy"
+  explanation: "Murphy had previously appeared in Nolan's Batman films, Inception and Dunkirk. Oppenheimer put him in the central role."
+
+- id: mov_pop_frozen_olaf
+  category: Movies
+  question: "What kind of character is Olaf in Frozen?"
+  options: ["A reindeer", "A troll", "A snowman", "A wolf"]
+  answer: "A snowman"
+  explanation: "Elsa's magic brings Olaf to life. Despite being made of snow, he dreams enthusiastically about experiencing summer."
+
+- id: mov_pop_deadpool_actor
+  category: Movies
+  question: "Who plays the title character in the 2016 film Deadpool?"
+  options: ["Ryan Gosling", "Chris Pratt", "Paul Rudd", "Ryan Reynolds"]
+  answer: "Ryan Reynolds"
+  explanation: "Deadpool frequently breaks the fourth wall by addressing the audience. His civilian name is Wade Wilson."
+
+- id: mov_pop_katniss_actor
+  category: Movies
+  question: "Who plays Katniss Everdeen in the original Hunger Games film series?"
+  options: ["Jennifer Lawrence", "Shailene Woodley", "Kristen Stewart", "Emma Watson"]
+  answer: "Jennifer Lawrence"
+  explanation: "Katniss becomes a tribute after volunteering in place of her younger sister, Prim. Her skill with a bow becomes one of her defining traits."
+
+- id: mov_pop_jack_sparrow_actor
+  category: Movies
+  question: "Which actor plays Captain Jack Sparrow in the Pirates of the Caribbean films?"
+  options: ["Orlando Bloom", "Johnny Depp", "Geoffrey Rush", "Jude Law"]
+  answer: "Johnny Depp"
+  explanation: "Jack first appears in The Curse of the Black Pearl, released in 2003. Orlando Bloom plays Will Turner, while Geoffrey Rush plays Barbossa."
+
+- id: mov_pop_prada_magazine
+  category: Movies
+  question: "What is the name of the fictional fashion magazine in The Devil Wears Prada?"
+  options: ["Catwalk", "Couture", "Runway", "Spotlight"]
+  answer: "Runway"
+  explanation: "Meryl Streep plays its formidable editor, Miranda Priestly. Anne Hathaway plays Andy Sachs, who becomes her assistant."
+
+- id: mov_pop_minions_debut
+  category: Movies
+  question: "The Minions first appeared in which 2010 animated film?"
+  options: ["Megamind", "Tangled", "How to Train Your Dragon", "Despicable Me"]
+  answer: "Despicable Me"
+  explanation: "The yellow henchmen work for Gru. Their popularity later led to their own spin-off films."
+
+- id: mov_pop_twilight_edward
+  category: Movies
+  question: "Who plays Edward Cullen in the Twilight films?"
+  options: ["Robert Pattinson", "Taylor Lautner", "Daniel Radcliffe", "Nicholas Hoult"]
+  answer: "Robert Pattinson"
+  explanation: "Taylor Lautner plays Jacob Black, Edward's romantic rival. Pattinson had previously played Cedric Diggory in Harry Potter and the Goblet of Fire."
+
+- id: mov_pop_mean_girls_colour
+  category: Movies
+  question: "In the 2004 film Mean Girls, which colour do the Plastics wear on Wednesdays?"
+  options: ["Purple", "Pink", "Yellow", "Black"]
+  answer: "Pink"
+  explanation: "The Wednesday colour rule is part of the clique's strict dress code. The film follows Cady Heron as she becomes entangled in their social world."
+  
 - id: mov_ponyo
   category: Movies
   question: "At the start of Ponyo, the title character is a magical creature resembling which animal?"
@@ -2135,12 +2114,6 @@
   answer: "Goldfish"
   explanation: "Ponyo wants to become human after meeting Sōsuke. The film draws loosely on the idea of a sea creature longing for life on land."
 
-- id: mov_your_name
-  category: Movies
-  question: "Who directed the 2016 animated film Your Name?"
-  options: ["Makoto Shinkai", "Isao Takahata", "Mamoru Hosoda", "Satoshi Kon"]
-  answer: "Makoto Shinkai"
-  explanation: "The film follows two teenagers whose lives become linked through body-swapping. Shinkai also directed Weathering with You."
 
 - id: mov_akira_city
   category: Movies
@@ -2149,33 +2122,6 @@
   answer: "Neo-Tokyo"
   explanation: "Neo-Tokyo is a futuristic reconstruction of Tokyo. The film adapted Katsuhiro Otomo's manga and was directed by Otomo himself."
 
-- id: mov_ghost_shell
-  category: Movies
-  question: "Major Motoko Kusanagi is a central character in which 1995 animated film?"
-  options: ["Metropolis", "Paprika", "Perfect Blue", "Ghost in the Shell"]
-  answer: "Ghost in the Shell"
-  explanation: "Kusanagi is a cyborg working in a security unit. The film asks how memory and consciousness relate to personal identity."
-
-- id: mov_seven_samurai
-  category: Movies
-  question: "Who directed the 1954 film Seven Samurai?"
-  options: ["Akira Kurosawa", "Hirokazu Kore-eda", "Yasujirō Ozu", "Kenji Mizoguchi"]
-  answer: "Akira Kurosawa"
-  explanation: "Villagers hire samurai to defend them from bandits. The film later inspired the western The Magnificent Seven."
-
-- id: mov_rashomon
-  category: Movies
-  question: "The storytelling of Rashomon is especially known for showing what?"
-  options: ["Every scene in reverse order", "A story told only through letters", "Conflicting accounts of the same event", "One continuous unedited shot"]
-  answer: "Conflicting accounts of the same event"
-  explanation: "Different witnesses describe events differently. The phrase 'Rashomon effect' is now used for conflicting interpretations or memories."
-
-- id: mov_tokyo_story
-  category: Movies
-  question: "Which Japanese director made Tokyo Story in 1953?"
-  options: ["Yasujirō Ozu", "Mamoru Oshii", "Takeshi Kitano", "Akira Kurosawa"]
-  answer: "Yasujirō Ozu"
-  explanation: "The film follows elderly parents visiting their grown children. Ozu's restrained style often focuses on family life and generational change."
 
 - id: mov_crouching_tiger
   category: Movies
@@ -2184,19 +2130,13 @@
   answer: "Ang Lee"
   explanation: "The film combines a martial-arts adventure with restrained romantic longing. Ang Lee has directed films in several languages and genres."
 
-- id: mov_mood_love
-  category: Movies
-  question: "In the Mood for Love was directed by whom?"
-  options: ["Johnnie To", "Bong Joon Ho", "Stephen Chow", "Wong Kar-wai"]
-  answer: "Wong Kar-wai"
-  explanation: "The film follows neighbours who suspect their spouses are having an affair. Its costumes, framing and repeated music create a distinctive atmosphere."
 
 - id: mov_infernal_affairs
   category: Movies
   question: "Martin Scorsese's The Departed is a remake of which Hong Kong film?"
   options: ["A Better Tomorrow", "Hard Boiled", "Police Story", "Infernal Affairs"]
   answer: "Infernal Affairs"
-  explanation: "Infernal Affairs centres on an undercover policeman and a criminal mole. The Departed relocates the premise to Boston."
+  explanation: "Infernal Affairs centres on an undercover policeman and a criminal mole, while The Departed relocates the premise to Boston."
 
 - id: mov_hero_director
   category: Movies
@@ -2205,12 +2145,6 @@
   answer: "Zhang Yimou"
   explanation: "The film retells events through different perspectives and colour palettes. Its plot revolves around an encounter with the King of Qin."
 
-- id: mov_red_lantern
-  category: Movies
-  question: "Which actress stars as Songlian in Raise the Red Lantern?"
-  options: ["Gong Li", "Zhang Ziyi", "Maggie Cheung", "Michelle Yeoh"]
-  answer: "Gong Li"
-  explanation: "Zhang Yimou's film uses lantern-lighting rituals within a wealthy household. Gong Li was a frequent collaborator in his early films."
 
 - id: mov_snowpiercer
   category: Movies
@@ -2219,12 +2153,6 @@
   answer: "Snowpiercer"
   explanation: "Bong Joon Ho uses the train's separate carriages to explore class hierarchy. The story was adapted from a French graphic novel."
 
-- id: mov_oldboy_director
-  category: Movies
-  question: "Who directed the 2003 South Korean film Oldboy?"
-  options: ["Kim Ki-duk", "Park Chan-wook", "Bong Joon Ho", "Lee Chang-dong"]
-  answer: "Park Chan-wook"
-  explanation: "The film follows a man seeking answers after years of unexplained imprisonment. It is part of Park's thematically linked Vengeance Trilogy."
 
 - id: mov_busan
   category: Movies
@@ -2240,40 +2168,12 @@
   answer: "Anthony Chen"
   explanation: "The 2013 film follows a Singaporean family and their Filipina domestic worker. Its title refers to a province in the Philippines."
 
-- id: mov_shirkers
-  category: Movies
-  question: "The documentary Shirkers revisits the making of a teenage film project in which city?"
-  options: ["Taipei", "Singapore", "Kuala Lumpur", "Hong Kong"]
-  answer: "Singapore"
-  explanation: "Director Sandi Tan returns to footage from the project she made with friends. The documentary explores creativity, loss and a missing film."
-
 - id: mov_crazy_rich
   category: Movies
   question: "Much of Crazy Rich Asians takes place in which country?"
   options: ["Singapore", "South Korea", "Thailand", "Japan"]
   answer: "Singapore"
   explanation: "The 2018 film features locations such as Changi Airport and Gardens by the Bay. It is based on Kevin Kwan's novel."
-
-- id: mov_lunchbox
-  category: Movies
-  question: "The Indian film The Lunchbox centres on a misdelivered lunch in which city?"
-  options: ["Kolkata", "Mumbai", "Delhi", "Chennai"]
-  answer: "Mumbai"
-  explanation: "A mistaken delivery connects two strangers through notes. The story draws on Mumbai's well-known lunch-delivery system."
-
-- id: mov_rrr_language
-  category: Movies
-  question: "The 2022 film RRR was originally made primarily in which language?"
-  options: ["Telugu", "Hindi", "Tamil", "Malayalam"]
-  answer: "Telugu"
-  explanation: "RRR was directed by S. S. Rajamouli. Dubbing helped it reach audiences in many other languages."
-
-- id: mov_lagaan
-  category: Movies
-  question: "In Lagaan, villagers challenge British officers to a match in which sport?"
-  options: ["Field hockey", "Polo", "Football", "Cricket"]
-  answer: "Cricket"
-  explanation: "The stakes involve a tax imposed on the village. The title Lagaan refers to that tax."
 
 - id: mov_amelie
   category: Movies
@@ -2296,19 +2196,6 @@
   answer: "Guillermo del Toro"
   explanation: "The film places a dark fairy tale beside life in Spain in 1944. Its fantastical creatures coexist with very human violence."
 
-- id: mov_life_beautiful
-  category: Movies
-  question: "Who both directed Life Is Beautiful and played its protagonist Guido?"
-  options: ["Marcello Mastroianni", "Federico Fellini", "Giuseppe Tornatore", "Roberto Benigni"]
-  answer: "Roberto Benigni"
-  explanation: "The 1997 Italian film moves from romantic comedy into a story set during the Holocaust. Benigni won an acting Oscar for the role."
-
-- id: mov_bicycle_thieves
-  category: Movies
-  question: "In Bicycle Thieves, the stolen bicycle is crucial because the protagonist needs it for what?"
-  options: ["A sporting competition", "His new job", "A journey to another country", "A wedding gift"]
-  answer: "His new job"
-  explanation: "The bicycle is essential to Antonio's work putting up posters. Its theft turns an ordinary object into a threat to the family's livelihood."
 
 - id: mov_paddington_name
   category: Movies
@@ -2350,7 +2237,7 @@
   question: "Coco draws heavily on which Mexican celebration?"
   options: ["Cinco de Mayo", "Guelaguetza", "Las Posadas", "Día de Muertos"]
   answer: "Día de Muertos"
-  explanation: "Día de Muertos honours deceased loved ones. Memory, family photographs and offerings are central to the film's story."
+  explanation: "Día de Muertos translates to Day of the Dead, and honours deceased loved ones. Memory, family photographs and offerings are central to the film's story."
 
 - id: mov_ratatouille
   category: Movies
@@ -2760,27 +2647,6 @@
   answer: "Granite"
   explanation: "Granite is hard and durable. Sweeping influences how a stone travels over the specially prepared ice."
 
-- id: lei_cricket_six
-  category: Leisure
-  question: "In cricket, a ball hit over the boundary without first touching the ground normally scores how many runs?"
-  options: ["8", "6", "4", "5"]
-  answer: "6"
-  explanation: "A boundary reached after the ball touches the ground normally scores four. Clearing it on the full normally scores six."
-
-- id: lei_cricket_stumps
-  category: Leisure
-  question: "How many stumps make up one cricket wicket?"
-  options: ["4", "3", "2", "5"]
-  answer: "3"
-  explanation: "Two small bails rest on top of the three stumps. A ground has a wicket at each end of the pitch."
-
-- id: lei_snooker_break
-  category: Leisure
-  question: "Without a free ball, what is the highest possible break in standard snooker?"
-  options: ["180", "155", "147", "120"]
-  answer: "147"
-  explanation: "Fifteen reds with fifteen blacks give 120 points. Clearing the six colours adds another 27."
-
 - id: lei_darts_max
   category: Leisure
   question: "What is the highest score possible with three darts in a standard visit?"
@@ -2836,27 +2702,6 @@
   options: ["A faster memory card", "A narrower aperture opening", "A wider aperture opening", "A longer exposure automatically"]
   answer: "A wider aperture opening"
   explanation: "The f-number is a ratio involving focal length and aperture diameter. A wider opening lets in more light at a given shutter speed."
-
-- id: lei_shutter_speed
-  category: Leisure
-  question: "To freeze a fast-moving subject in a photograph, which change usually helps?"
-  options: ["Always turn off autofocus", "Always choose black and white", "Use a longer exposure time", "Use a shorter exposure time"]
-  answer: "Use a shorter exposure time"
-  explanation: "A fast shutter records less movement during the exposure. Longer exposures can deliberately turn movement into blur."
-
-- id: lei_crochet
-  category: Leisure
-  question: "Which tool is characteristic of crochet rather than knitting?"
-  options: ["A loom shuttle", "A pair of straight knitting needles", "A hooked needle", "A spinning wheel"]
-  answer: "A hooked needle"
-  explanation: "Crochet typically uses one hook to form stitches. Knitting commonly uses two or more needles."
-
-- id: lei_quilting
-  category: Leisure
-  question: "Quilting usually joins a fabric top and backing with what between them?"
-  options: ["A sheet of glass", "A layer of batting or wadding", "A metal mesh", "Wet clay"]
-  answer: "A layer of batting or wadding"
-  explanation: "Stitching holds the layers together and can form decorative patterns. Piecing the top and quilting the layers are related but different tasks."
 
 - id: lei_contour_map
   category: Leisure
@@ -3733,12 +3578,6 @@
   answer: "Emulsion"
   explanation: "Tiny oil droplets are dispersed through a water-based phase. Components of egg yolk help keep the droplets from quickly separating."
 
-- id: food_bain_marie
-  category: Food
-  question: "A bain-marie uses what to provide gentle, indirect heat?"
-  options: ["A water bath", "A blast of cold air", "A bed of coarse salt only", "An open charcoal flame"]
-  answer: "A water bath"
-  explanation: "Water surrounds the cooking vessel and moderates heating. The technique is useful for delicate preparations such as custards."
 
 - id: food_mise_en_place
   category: Food
