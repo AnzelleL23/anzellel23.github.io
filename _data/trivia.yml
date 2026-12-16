@@ -1640,7 +1640,7 @@
   answer: "Virgil"
   explanation: "Virgil also guides Dante through most of Purgatory. Beatrice later takes over as a guide towards Paradise."
 
-  - id: lit_dante_level_hell
+- id: lit_dante_level_hell
   category: Literature
   question: "In Dante's Inferno, what is the second level of Hell?"
   options: ["Gluttony", "Wrath", "Lust", "Limbo"]
