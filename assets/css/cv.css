@@ -127,3 +127,43 @@
   .cv-timeline-page .cv-entry__title { flex-basis: 100%; }
   .cv-timeline-page .cv-section { margin-top: 2.1rem; }
 }
+
+/* Institution logos: preserve the original artwork on a white backing. */
+.cv-timeline-page .cv-entry__institution {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.cv-timeline-page .cv-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 72px;
+  width: 72px;
+  height: 48px;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid #e7ebf0;
+  border-radius: 8px;
+}
+.cv-timeline-page .cv-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.cv-timeline-page .cv-entry__institution-text {
+  flex: 1;
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .cv-timeline-page .cv-logo-wrap {
+    flex-basis: 64px;
+    width: 64px;
+    height: 44px;
+    padding: 5px;
+  }
+  }
+
+/* These two source files include extra blank canvas around the artwork. */
+.cv-timeline-page .cv-logo--padded { object-fit: cover; }

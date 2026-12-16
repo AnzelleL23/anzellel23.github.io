@@ -1,0 +1,16 @@
+Logo source files
+
+Downloaded from the organisations' own websites. Original artwork is unchanged.
+
+nus.png
+https://scale.nus.edu.sg/images/default-source/graduate-page/edm/nus-logo-fc.png
+
+astar.png
+https://search.rsc.a-star.edu.sg/img/astar-logo-square.png
+
+dbs.svg
+https://www.dbs.com/iwov-resources/flp/images/dbs_logo.svg
+
+lta.png
+https://www.lta.gov.sg/content/dam/ltagov/img/general/logo.png
+
