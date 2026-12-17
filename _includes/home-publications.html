@@ -10,7 +10,7 @@
         <h3 class="publication-card__title" id="home-publication-{{ forloop.index }}">{{ paper.title | escape }}</h3>
         {% if paper.year and paper.year != '' %}<span class="publication-card__year">{{ paper.year | escape }}</span>{% endif %}
       </div>
-      {% if paper.authors and paper.authors != '' %}<p class="publication-card__authors">{{ paper.authors | escape }}</p>{% endif %}
+      {% if paper.authors and paper.authors != '' %}<p class="publication-card__authors">{{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
       {% if paper.venue and paper.venue != '' %}<p class="publication-card__venue">{{ paper.venue | escape }}</p>{% endif %}
       {% if paper.links.size > 0 %}
       <div class="publication-card__links" aria-label="Resources for {{ paper.title | escape }}">
