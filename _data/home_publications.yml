@@ -12,9 +12,9 @@ publications:
         url: "https://github.com/AnzelleL23/SSS"
 
   - title: "Propagation of Chaos for Mean-Field Langevin Dynamics and its Application to Model Ensemble"
-      authors: "Atsushi Nitanda, **Anzelle Lee**, Damian Tan, Mizuki Sakaguchi, Taiji Suzuki"
-      venue: "ICML 2025"
-      year: 2025
-      links:
-        - label: "Paper"
-          url: "https://arxiv.org/abs/2502.05784"
+    authors: "Atsushi Nitanda, **Anzelle Lee**, Damian Tan, Mizuki Sakaguchi, Taiji Suzuki"
+    venue: "ICML 2025"
+    year: 2025
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/abs/2502.05784"
