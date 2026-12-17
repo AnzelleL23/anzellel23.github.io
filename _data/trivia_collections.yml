@@ -4,9 +4,24 @@ collections:
   - title: "Trivia Jul-Oct 2026"
     date: "2026-10-31"
     url: "https://www.dropbox.com/scl/fi/b262lgmxubbmpw06olen7/2026_10_quiz.pdf?rlkey=h89r4lf54wwgu0rrrmpjt1wa2&st=hifqqyf9&dl=0"
-    description: "20 questions general knowledge."
+    description: "20 questions, general knowledge."
     
-  - title: "Trivia Mar-Jun 2026"
+  - title: "Trivia May-Jun 2026"
     date: "2026-06-30"
-    url: "https://www.dropbox.com/scl/fi/l8byqnaztwwz9odwa0yd3/2026_06_quiz.pdf?rlkey=1gu4l5vi70govtkh1v9ct879k&st=25a86khn&dl=0"
-    description: "10 questions movies."
+    url: "https://www.dropbox.com/scl/fi/l8byqnaztwwz9odwa0yd3/2026_06_quiz.pdf?rlkey=1gu4l5vi70govtkh1v9ct879k&st=bhth35xr&dl=0"
+    description: "10 questions, Portugal."
+
+  - title: "Trivia Mar-Apr 2026"
+    date: "2026-04-30"
+    url: "https://www.dropbox.com/scl/fi/njywhpus2s8nbwwhlrnxs/2026_04_quiz.pdf?rlkey=n8pc17qrde052czfggvu5ol12&st=6ev6q3qc&dl=0"
+    description: "10 questions, movies."
+
+  - title: "Trivia Jan-Feb 2026"
+    date: "2026-02-28"
+    url: "https://www.dropbox.com/scl/fi/triq0el78jnlwm71zkere/2026_02_quiz.pdf?rlkey=r15l2fdvvclba3z7oj58idhr5&st=pg0jz22j&dl=0"
+    description: "15 questions, brands."
+
+  - title: "Trivia Dec 2025"
+    date: "2025-12-31"
+    url: "https://www.dropbox.com/scl/fi/3ba1lbsjgwnyxks0d6i8w/2025_12_quiz.pdf?rlkey=ubus22rlrrx04iwniimhb4e1a&st=qahozone&dl=0"
+    description: "20 questions, 2025 in review."
