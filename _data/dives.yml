@@ -257,3 +257,14 @@ locations:
     favourite_site: ""
     highlights: []
     comments: ""
+
+  # Approximate Padang Bai destination point; edit details when ready.
+  - id: padang-bai
+    location: "Padang Bai, Bali"
+    country: "Indonesia"
+    latitude: -8.5317
+    longitude: 115.5072
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""

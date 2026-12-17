@@ -51,6 +51,80 @@
   ui['countries-label'].textContent = countries.size === 1 ? 'country' : 'countries';
   ui.stats.hidden = false;
 
+  // Build both lists from the same data as the map, so they stay in sync.
+  const groupsByCountry = new Map();
+  for (const place of locations) {
+    const key = place.country.toLocaleLowerCase();
+    if (!groupsByCountry.has(key)) groupsByCountry.set(key, {
+      country: place.country || 'Country not added', places: []
+    });
+    groupsByCountry.get(key).places.push(place);
+  }
+  const countryGroups = [...groupsByCountry.values()]
+    .sort((a, b) => a.country.localeCompare(b.country, 'en'));
+  countryGroups.forEach(group => group.places.sort((a, b) => a.location.localeCompare(b.location, 'en')));
+
+  const summary = element('dialog', 'dive-log__summary');
+  summary.id = 'dive-log-summary';
+  summary.setAttribute('aria-labelledby', 'dive-log-summary-title');
+  const summaryHeader = element('div', 'dive-log__summary-header');
+  const summaryTitle = element('h4');
+  summaryTitle.id = 'dive-log-summary-title';
+  const summaryClose = element('button', 'dive-log__summary-close', '×');
+  summaryClose.type = 'button';
+  summaryClose.setAttribute('aria-label', 'Close list');
+  summaryClose.autofocus = true;
+  const summaryBody = element('div', 'dive-log__summary-body');
+  summaryHeader.append(summaryTitle, summaryClose);
+  summary.append(summaryHeader, summaryBody);
+  root.append(summary);
+  summaryClose.addEventListener('click', () => summary.close());
+  summary.addEventListener('click', event => {
+    if (event.target !== summary) return;
+    const rect = summary.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) summary.close();
+  });
+
+  let focusLocation;
+  function openSummary(kind) {
+    summaryBody.replaceChildren();
+    if (kind === 'countries') {
+      summaryTitle.textContent = `${countries.size} ${countries.size === 1 ? 'country' : 'countries'}`;
+      const list = element('ul');
+      countryGroups.filter(group => group.places[0].country).forEach(group => {
+        list.append(element('li', '', group.country));
+      });
+      summaryBody.append(list.childElementCount ? list : element('p', '', 'No countries added yet.'));
+    } else {
+      summaryTitle.textContent = `${locations.length} dive ${locations.length === 1 ? 'location' : 'locations'}`;
+      for (const group of countryGroups) {
+        const section = element('section', 'dive-log__summary-group');
+        section.append(element('h5', '', `${group.country} (${group.places.length})`));
+        const list = element('ul');
+        for (const place of group.places) {
+          const item = element('li');
+          if (place.hasCoordinates && focusLocation) {
+            const link = element('button', 'dive-log__location-link', place.location);
+            link.type = 'button';
+            link.addEventListener('click', () => {
+              summary.close();
+              focusLocation(place.id);
+            });
+            item.append(link);
+          } else item.textContent = place.location;
+          list.append(item);
+        }
+        section.append(list);
+        summaryBody.append(section);
+      }
+      if (!locations.length) summaryBody.append(element('p', '', 'No dive locations added yet.'));
+    }
+    summary.showModal();
+  }
+  find('show-countries').addEventListener('click', () => openSummary('countries'));
+  find('show-locations').addEventListener('click', () => openSummary('locations'));
+
   function entryContent(place) {
     const body = element('div', 'dive-log__entry');
     const facts = element('dl', 'dive-log__facts');
@@ -131,6 +205,15 @@
     marker.getElement().setAttribute('aria-label', `Open dive log for ${place.location}`);
     markers.set(place.id, marker);
   }
+  focusLocation = id => {
+    const marker = markers.get(id);
+    if (!marker) return;
+    map.setView(marker.getLatLng(), Math.max(map.getZoom(), 7), { animate: false });
+    marker.openPopup();
+    // Move keyboard focus from the closed list to the selected map pin.
+    marker.getElement().focus({ preventScroll: true });
+    ui.map.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  };
   if (locations.some(place => !place.hasCoordinates)) {
     status('Some dive locations do not have valid map coordinates yet.');
   }
