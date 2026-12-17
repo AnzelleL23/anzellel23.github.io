@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="{{ '/assets/css/home-publications.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+
+{% capture home_publication_cards %}
+<div class="home-publications">
+  {% if site.data.research.publications.size > 0 %}
+  <div class="home-publications__list">
+    {% for paper in site.data.research.publications %}
+    <article class="publication-card" aria-labelledby="home-publication-{{ forloop.index }}">
+      <div class="publication-card__header">
+        <h3 class="publication-card__title" id="home-publication-{{ forloop.index }}">{{ paper.title | escape }}</h3>
+        {% if paper.year and paper.year != '' %}<span class="publication-card__year">{{ paper.year | escape }}</span>{% endif %}
+      </div>
+      {% if paper.authors and paper.authors != '' %}<p class="publication-card__authors">{{ paper.authors | escape }}</p>{% endif %}
+      {% if paper.venue and paper.venue != '' %}<p class="publication-card__venue">{{ paper.venue | escape }}</p>{% endif %}
+      {% if paper.links.size > 0 %}
+      <div class="publication-card__links" aria-label="Resources for {{ paper.title | escape }}">
+        {% for resource in paper.links %}
+        {% assign resource_url = resource.url | strip %}
+        {% if resource_url != '' %}
+        {% assign resource_label = resource.label | default: 'Paper' %}
+        {% assign resource_key = resource_label | downcase %}
+        <a class="publication-card__link{% if resource_key == 'paper' or resource_key == 'pdf' %} publication-card__link--primary{% endif %}"
+          href="{{ resource_url | escape }}" target="_blank" rel="noopener noreferrer">
+          {{ resource_label | escape }}
+        </a>
+        {% endif %}
+        {% endfor %}
+      </div>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="home-publications__empty"><p>WIP</p></div>
+  {% endif %}
+</div>
+
+{% endcapture %}
+{{ home_publication_cards | strip_newlines | strip }}

@@ -19,7 +19,7 @@ Feel free to reach out via the links on the left for collaborations or discussio
 
 ## Publications
 
-WIP
+{% include home-publications.html %}
 
 --- 
 
