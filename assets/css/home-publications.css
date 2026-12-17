@@ -1,4 +1,4 @@
-/* Compact homepage cards. Publication details live in _data/research.yml. */
+/* Compact homepage cards. Publication details live in _data/home_publications.yml. */
 .home-publications {
   --publication-bg: var(--bg, #fff);
   --publication-border: var(--home-outline, #dfe8f4);

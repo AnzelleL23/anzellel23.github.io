@@ -1,0 +1,22 @@
+# HOMEPAGE PUBLICATIONS ONLY
+# This file does not control or change the Research page.
+# Replace publications: [] with entries using the example below.
+# Keep the indentation and use your own titles, authors, venues and URLs.
+
+publications: []
+
+# EXAMPLE — uncomment and replace with your own paper details:
+# publications:
+#   - title: "Your paper title"
+#     authors: "Author One, Anzelle Lee, Author Three"
+#     venue: "Conference or journal name"
+#     year: 2026
+#     links:
+#       - label: "Paper"
+#         url: "https://example.com/your-paper"
+#       - label: "Code"
+#         url: "https://example.com/your-code"
+#
+# Add further - title: blocks at the same indentation.
+# Omit the Code entry if there is no public code.
+# Keep publications: only once. Do not edit _data/research.yml for these cards.

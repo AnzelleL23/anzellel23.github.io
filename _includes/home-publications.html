@@ -2,9 +2,9 @@
 
 {% capture home_publication_cards %}
 <div class="home-publications">
-  {% if site.data.research.publications.size > 0 %}
+  {% if site.data.home_publications.publications.size > 0 %}
   <div class="home-publications__list">
-    {% for paper in site.data.research.publications %}
+    {% for paper in site.data.home_publications.publications %}
     <article class="publication-card" aria-labelledby="home-publication-{{ forloop.index }}">
       <div class="publication-card__header">
         <h3 class="publication-card__title" id="home-publication-{{ forloop.index }}">{{ paper.title | escape }}</h3>
