@@ -11,7 +11,7 @@ permalink: /misc/
 <link rel="stylesheet" href="{{ '/assets/css/dive-tier-list.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="misc-page">
-  <p class="misc-lead">Random content that may or may not be interesting.</p>
+  <p class="misc-lead">Random content about some of my hobbies that you may or may not find interesting.</p>
 
   <nav class="misc-jumps" aria-label="On this page">
     <a href="#section-1">Scuba Diving <span aria-hidden="true">↓</span></a>
@@ -50,7 +50,8 @@ permalink: /misc/
 
     <section class="trivia-collections" aria-labelledby="trivia-collections-title">
       <h3 id="trivia-collections-title">Trivia collections</h3>
-      <p>Every so often, I try to put together a PDF of questions I’ve learnt or found interesting. You can find the collections here.</p>
+      <p>Every so often, I try to put together a PDF of things that I've learn about recently, along with some good ones that I've stumbled across again. 
+        Although I doubt any of these are University Challenge difficulty, I hope that you will still have some fun and learn something new from these quizzes.</p>
       {% assign shared_pdfs = site.data.trivia_collections.collections | sort: 'date' | reverse %}
       {% if shared_pdfs.size > 0 %}
       <ul class="trivia-collections__list">
