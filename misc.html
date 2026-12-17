@@ -52,27 +52,44 @@ permalink: /misc/
       <h3 id="trivia-collections-title">Trivia collections</h3>
       <p>Every so often, I try to put together a PDF of things that I've learn about recently, along with some good ones that I've stumbled across again. 
         Although I doubt any of these are University Challenge difficulty, I hope that you will still have some fun and learn something new from these quizzes.</p>
-      {% assign shared_pdfs = site.data.trivia_collections.collections | sort: 'date' | reverse %}
+      {% assign shared_pdfs = site.data.trivia_collections.collections | where_exp: 'pdf', 'pdf.url != nil' | where_exp: 'pdf', "pdf.url != ''" | where_exp: 'pdf', 'pdf.title != nil' | where_exp: 'pdf', "pdf.title != ''" | sort: 'date' | reverse %}
       {% if shared_pdfs.size > 0 %}
       <ul class="trivia-collections__list">
-        {% for pdf in shared_pdfs %}
-        {% if pdf.url and pdf.url != '' and pdf.title %}
-        <li>
-          <a class="trivia-collections__link" href="{{ pdf.url | escape }}" target="_blank" rel="noopener noreferrer">
-            <span class="trivia-collections__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
-            </span>
-            <span class="trivia-collections__text">
-              <span class="trivia-collections__title">{{ pdf.title | escape }}</span>
-              {% if pdf.date %}<time datetime="{{ pdf.date | escape }}">{{ pdf.date | date: '%B %Y' }}</time>{% endif %}
-              {% if pdf.description %}<span class="trivia-collections__description">{{ pdf.description | escape }}</span>{% endif %}
-            </span>
-            <span class="trivia-collections__type">PDF <span aria-hidden="true">↗</span></span>
-          </a>
-        </li>
-        {% endif %}
+        {% for pdf in shared_pdfs limit: 1 %}
+        {% include trivia-collection-card.html %}
         {% endfor %}
       </ul>
+      <p class="trivia-collections__archive-prompt" data-trivia-archive-prompt hidden>For older quizzes, <button class="trivia-collections__archive-open" type="button" data-trivia-archive-open aria-haspopup="dialog" aria-controls="trivia-archive" aria-label="View older trivia quizzes">click here</button>.</p>
+
+      <dialog class="trivia-collections__archive" id="trivia-archive" aria-labelledby="trivia-archive-title">
+        <div class="trivia-collections__archive-header">
+          <h2 id="trivia-archive-title">Older trivia quizzes</h2>
+          <button class="trivia-collections__archive-close" type="button" data-trivia-archive-close aria-label="Close older quizzes" autofocus><span aria-hidden="true">×</span></button>
+        </div>
+        <div class="trivia-collections__archive-body">
+          {% if shared_pdfs.size > 1 %}
+          <ul class="trivia-collections__list">
+            {% for pdf in shared_pdfs offset: 1 %}
+            {% include trivia-collection-card.html %}
+            {% endfor %}
+          </ul>
+          {% else %}
+          <p class="trivia-collections__archive-empty">No older quizzes yet. More collections will appear here as I add them!</p>
+          {% endif %}
+        </div>
+      </dialog>
+      <noscript>
+        {% if shared_pdfs.size > 1 %}
+        <details class="trivia-collections__archive-fallback">
+          <summary>View older trivia quizzes</summary>
+          <ul class="trivia-collections__list">
+            {% for pdf in shared_pdfs offset: 1 %}
+            {% include trivia-collection-card.html %}
+            {% endfor %}
+          </ul>
+        </details>
+        {% endif %}
+      </noscript>
       {% else %}
       <p class="trivia-collections__empty">WIP</p>
       {% endif %}
@@ -89,3 +106,5 @@ permalink: /misc/
 
 <script src="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/dive-map.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+
+<script src="{{ '/assets/js/trivia-archive.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

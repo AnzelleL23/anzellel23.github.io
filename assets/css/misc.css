@@ -97,3 +97,25 @@
   .misc-page .misc-quiz__lengths, .misc-page .misc-quiz__options { grid-template-columns: 1fr; }
   .misc-page .trivia-collections__link { padding: 0.8rem; gap: 0.6rem; }
 }
+
+/* Keep the newest PDF on the page; older collections live in this popup. */
+.misc-page .trivia-collections > .trivia-collections__archive-prompt { margin: .9rem 0 0; }
+.misc-page .trivia-collections__archive-open { padding: 0; border: 0; background: transparent; color: var(--accent, #2563eb); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.misc-page .trivia-collections__archive-open:hover { text-decoration-thickness: 2px; }
+.misc-page .trivia-collections__archive {
+  box-sizing: border-box; width: min(600px, calc(100% - 2rem));
+  max-height: min(580px, calc(100dvh - 2rem)); padding: 0;
+  border: 1px solid var(--misc-outline); border-radius: 13px;
+  background: var(--misc-surface); color: var(--fg, #2b2f36);
+  box-shadow: 0 12px 42px #00000026;
+  overflow: hidden;
+}
+.misc-page .trivia-collections__archive[open] { display: flex; flex-direction: column; }
+.misc-page .trivia-collections__archive::backdrop { background: #102c3540; }
+.misc-page .trivia-collections__archive-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex: none; padding: 1rem; border-bottom: 1px solid var(--misc-outline); }
+.misc-page .trivia-collections__archive-header h2 { margin: 0; font-size: 1.05rem; line-height: 1.5; letter-spacing: -.02em; }
+.misc-page .trivia-collections__archive-close { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex: none; padding: 0; border: 0; border-radius: 6px; background: var(--misc-chip); color: var(--muted, #6b7280); font: inherit; font-size: 1.3rem; cursor: pointer; }
+.misc-page .trivia-collections__archive-body { padding: 1rem; overflow-y: auto; overscroll-behavior: contain; }
+.misc-page .trivia-collections__archive-empty { margin: 0; color: var(--muted, #6b7280); font-size: .85rem; line-height: 1.75; }
+.misc-page .trivia-collections__archive-fallback { margin-top: 1rem; font-size: .87rem; }
+.misc-page .trivia-collections__archive-fallback summary { margin-bottom: .8rem; cursor: pointer; }
