@@ -1,22 +1,20 @@
 # HOMEPAGE PUBLICATIONS ONLY
-# This file does not control or change the Research page.
-# Replace publications: [] with entries using the example below.
-# Keep the indentation and use your own titles, authors, venues and URLs.
 
-publications: []
+publications: 
+  - title: "A Semi-stochastic Sinkhorn Algorithm for Entropic Optimal Transport in the Imbalanced Support-size Regime"
+    authors: "**Anzelle Lee**, Guillaume Wang, Kenji Kawaguchi, Atsushi Nitanda"
+    venue: "arXiv preprint"
+    year: 2026
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/abs/2612.24791"
+      - label: "Code"
+        url: "https://github.com/AnzelleL23/SSS"
 
-# EXAMPLE — uncomment and replace with your own paper details:
-# publications:
-#   - title: "Your paper title"
-#     authors: "Author One, Anzelle Lee, Author Three"
-#     venue: "Conference or journal name"
-#     year: 2026
-#     links:
-#       - label: "Paper"
-#         url: "https://example.com/your-paper"
-#       - label: "Code"
-#         url: "https://example.com/your-code"
-#
-# Add further - title: blocks at the same indentation.
-# Omit the Code entry if there is no public code.
-# Keep publications: only once. Do not edit _data/research.yml for these cards.
+  - title: "Propagation of Chaos for Mean-Field Langevin Dynamics and its Application to Model Ensemble"
+      authors: "Atsushi Nitanda, **Anzelle Lee**, Damian Tan, Mizuki Sakaguchi, Taiji Suzuki"
+      venue: "ICML 2025"
+      year: 2025
+      links:
+        - label: "Paper"
+          url: "https://arxiv.org/abs/2502.05784"
