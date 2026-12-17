@@ -4,8 +4,14 @@ topics:
   - id: optimal-transport
     short: OT
     title: Optimal Transport
-    intro: >-
-      WIP
+    intro:  |-
+      Optimal Transport (OT) is basically the study of how can move mass between probability distributions at minimum cost. The classic analogy for this 
+      is the "mines and factories" problem, where suppose we have some coal mines (representing the supply) and factories (representing the demand). Our primary objective is to obtain 
+      a transport plan that tells us how much coal each mine should send to each factory, such that: (i) all supply is allocated; (ii) every factory's demand is met; 
+      and (iii) the total transportation cost is minimized. There are variations to the standard formulation of the OT problem e.g., entropic OT (EOT), which adds an entropy regularization 
+      term to encourage more spread-out transport plans. 
+
+      
 
   - id: mean-field-langevin-dynamics
     short: MFLD
