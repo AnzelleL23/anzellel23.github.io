@@ -1,15 +1,6 @@
-# YOUR PUBLIC DIVE LOG
-# Approximate destination pins, not exact dive sites.
-# Edit the details below each location to fill in your log.
-# Keep dives: null until you add the count; null is different from zero dives.
-# Keep quoted text, two-space indentation, and a unique id for each entry.
-# Coordinates are decimal degrees: negative latitude means south.
-# Bohol is a separate island/province from Cebu. Its pin is an island overview.
-# Maldives uses South Male Atoll as an approximate point south of Male.
-
 locations:
   - id: batam-nongsa
-    location: "Batam (near Nongsa Point)"
+    location: "North Batam"
     country: "Indonesia"
     latitude: 1.201
     longitude: 104.092
@@ -19,7 +10,7 @@ locations:
     comments: ""
 
   - id: tioman
-    location: "Tioman Island"
+    location: "Tioman"
     country: "Malaysia"
     latitude: 2.817
     longitude: 104.183
@@ -109,7 +100,7 @@ locations:
     comments: ""
 
   - id: maldives-south-male
-    location: "Maldives (south of Malé)"
+    location: "Maldives (Central Atolls"
     country: "Maldives"
     latitude: 4.0
     longitude: 73.4167
@@ -169,7 +160,7 @@ locations:
     comments: ""
 
   - id: anilao
-    location: "Anilao, Batangas"
+    location: "Anilao"
     country: "Philippines"
     latitude: 13.759
     longitude: 120.9284
@@ -179,7 +170,7 @@ locations:
     comments: ""
 
   - id: puerto-galera-sabang
-    location: "Puerto Galera (Sabang Beach)"
+    location: "Puerto Galera"
     country: "Philippines"
     latitude: 13.5203
     longitude: 120.976
