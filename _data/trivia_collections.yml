@@ -25,3 +25,13 @@ collections:
     date: "2025-12-31"
     url: "https://www.dropbox.com/scl/fi/3ba1lbsjgwnyxks0d6i8w/2025_12_quiz.pdf?rlkey=ubus22rlrrx04iwniimhb4e1a&st=qahozone&dl=0"
     description: "20 questions, 2025 in review."
+
+  - title: "Trivia Sep-Nov 2025"
+    date: "2025-11-30"
+    url: "https://www.dropbox.com/scl/fi/8fk0b1o7027hmlz3jo9zq/2025_11_quiz.pdf?rlkey=7uhuokok94mxwia7x70r84c52&st=8w0qdt3y&dl=0"
+    description: "10 questions, political movements."
+
+  - title: "Trivia Aug 2025"
+    date: "2025-11-31"
+    url: "https://www.dropbox.com/scl/fi/8lt0fpe8k46egu5wfo5ta/2025_08_quiz.pdf?rlkey=r6l2zuuipqpb7kpes38yxhyrx&st=t9hv2ppu&dl=0"
+    description: "10 questions, Singapore."
