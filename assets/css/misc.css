@@ -4,12 +4,14 @@
   --misc-tint: #eff6ff;
   --misc-outline: #dce7f5;
   --misc-chip: #e6effc;
+  --misc-heading-icon-bg: #edf3fc;
 }
 [data-theme="dark"] .misc-page {
   --misc-surface: #191f29;
   --misc-tint: #17263d;
   --misc-outline: #31445f;
   --misc-chip: #253853;
+  --misc-heading-icon-bg: #25344a;
 }
 .misc-page [hidden] { display: none !important; }
 .misc-page .misc-lead { margin: 0 0 1.2rem; color: var(--muted, #6b7280); font-size: 0.95rem; }
@@ -19,6 +21,19 @@
 .misc-page .misc-jumps a span { color: var(--accent, #2563eb); }
 .misc-page .misc-section + .misc-section { margin-top: 2.2rem; padding-top: 1.8rem; border-top: 1px solid var(--misc-outline); }
 .misc-page .misc-section > h2 { margin: 0 0 0.8rem; font-size: 1.25rem; letter-spacing: -0.02em; scroll-margin-top: 6rem; }
+.misc-page .misc-section__title { display: flex; align-items: center; gap: 0.7rem; }
+.misc-page .misc-section__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex: none;
+  border-radius: 11px;
+  background: var(--misc-heading-icon-bg);
+  color: var(--accent, #2563eb);
+}
+.misc-page .misc-section__icon svg { width: 21px; height: 21px; }
 .misc-page .misc-placeholder { margin: 0; color: var(--muted, #6b7280); font-size: 0.9rem; }
 .misc-page .misc-section-intro { margin: 0 0 1.2rem; color: var(--muted, #6b7280); font-size: 0.9rem; }
 .misc-page .misc-quiz { padding: 1.3rem; border: 1px solid var(--misc-outline); border-radius: 13px; background: var(--misc-tint); }
