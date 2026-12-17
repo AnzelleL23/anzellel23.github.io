@@ -45,7 +45,8 @@
   const countries = new Set(locations.map(place => place.country.toLocaleLowerCase()).filter(Boolean));
   ui.locations.textContent = String(locations.length);
   ui['locations-label'].textContent = locations.length === 1 ? 'location' : 'locations';
-  ui.count.textContent = String(locations.reduce((total, place) => total + (place.dives || 0), 0));
+  ui.count.textContent = locations.some(place => place.dives !== null)
+    ? String(locations.reduce((total, place) => total + (place.dives || 0), 0)) : '—';
   ui.countries.textContent = String(countries.size);
   ui['countries-label'].textContent = countries.size === 1 ? 'country' : 'countries';
   ui.stats.hidden = false;
@@ -95,7 +96,9 @@
     map.closePopup();
     map.fitBounds(worldBounds, { padding: [10, 10], animate: false });
   }
-  worldView();
+  // Start over Southeast Asia, even when the log includes other regions.
+  const defaultBounds = L.latLngBounds([[-12, 94], [21, 129]]);
+  map.fitBounds(defaultBounds, { padding: [20, 20], animate: false });
   ui.reset.hidden = false; ui.help.hidden = false;
   ui.reset.addEventListener('click', worldView);
 
@@ -127,10 +130,6 @@
     });
     marker.getElement().setAttribute('aria-label', `Open dive log for ${place.location}`);
     markers.set(place.id, marker);
-  }
-  if (markers.size) {
-    map.fitBounds(L.latLngBounds([...markers.values()].map(marker => marker.getLatLng())),
-      { padding: [45, 45], maxZoom: 3.5, animate: false });
   }
   if (locations.some(place => !place.hasCoordinates)) {
     status('Some dive locations do not have valid map coordinates yet.');
@@ -180,7 +179,6 @@
   if (window.ResizeObserver) {
     const resizeObserver = new ResizeObserver(() => {
       map.invalidateSize({ animate: false, pan: false });
-      if (!locations.length) worldView();
     });
     resizeObserver.observe(ui.map);
   } else window.addEventListener('resize', () => map.invalidateSize({ animate: false, pan: false }));

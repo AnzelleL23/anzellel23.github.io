@@ -1,41 +1,259 @@
 # YOUR PUBLIC DIVE LOG
-# The live map starts empty. To add your first place, delete `locations: []`
-# and uncomment the FIRST example block below, including its locations: line.
-# Replace the example values with your own.
-# Keep the two-space indentation. Put text in quotes; counts and coordinates
-# can be numbers. Use a different id for every location.
-# These are location summaries, so you can combine several trips to one place.
+# Approximate destination pins, not exact dive sites.
+# Edit the details below each location to fill in your log.
+# Keep dives: null until you add the count; null is different from zero dives.
+# Keep quoted text, two-space indentation, and a unique id for each entry.
+# Coordinates are decimal degrees: negative latitude means south.
+# Bohol is a separate island/province from Cebu. Its pin is an island overview.
+# Maldives uses South Male Atoll as an approximate point south of Male.
 
-locations: []
+locations:
+  - id: batam-nongsa
+    location: "Batam (near Nongsa Point)"
+    country: "Indonesia"
+    latitude: 1.201
+    longitude: 104.092
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
 
-# EXAMPLE ONLY — replace the values with your own before publishing.
-# locations:
-#   - id: tioman
-#     location: "Tioman Island"
-#     country: "Malaysia"
-#     latitude: 2.82
-#     longitude: 104.17
-#     dives: 0
-#     favourite_site: "Your favourite dive site"
-#     highlights:
-#       - "Something memorable you saw"
-#       - "Another highlight"
-#     comments: "A few words about the diving or your trip."
-#
-# Add another entry at the SAME indentation as the first one:
-#   - id: another-location
-#     location: "Another place"
-#     country: "Country name"
-#     latitude: 0.0
-#     longitude: 0.0
-#     dives: null
-#     favourite_site: ""
-#     highlights: []
-#     comments: ""
-#
-# Use null for dives if you have not added the count yet.
-# Coordinates must be latitude first, then longitude, in decimal degrees.
-# Negative latitude = south; negative longitude = west.
-# You can use a town/island's approximate centre rather than a precise dive site.
-# To write longer comments, replace the quoted string with | and indent each
-# following line two more spaces than comments:.
+  - id: tioman
+    location: "Tioman Island"
+    country: "Malaysia"
+    latitude: 2.817
+    longitude: 104.183
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: pulau-hantu
+    location: "Pulau Hantu"
+    country: "Singapore"
+    latitude: 1.225
+    longitude: 103.7525
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: koh-tao
+    location: "Koh Tao"
+    country: "Thailand"
+    latitude: 10.0981
+    longitude: 99.8381
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: sail-rock
+    location: "Sail Rock"
+    country: "Thailand"
+    latitude: 9.9451
+    longitude: 99.9907
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: mabul
+    location: "Mabul"
+    country: "Malaysia"
+    latitude: 4.2458
+    longitude: 118.6311
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: kapalai
+    location: "Kapalai"
+    country: "Malaysia"
+    latitude: 4.2167
+    longitude: 118.6833
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: sipadan
+    location: "Sipadan"
+    country: "Malaysia"
+    latitude: 4.1147
+    longitude: 118.6288
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: amed
+    location: "Amed, Bali"
+    country: "Indonesia"
+    latitude: -8.3346
+    longitude: 115.6409
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: tulamben
+    location: "Tulamben, Bali"
+    country: "Indonesia"
+    latitude: -8.275
+    longitude: 115.595
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: maldives-south-male
+    location: "Maldives (south of Malé)"
+    country: "Maldives"
+    latitude: 4.0
+    longitude: 73.4167
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: koh-phi-phi
+    location: "Koh Phi Phi"
+    country: "Thailand"
+    latitude: 7.7443
+    longitude: 98.7811
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: phuket
+    location: "Phuket"
+    country: "Thailand"
+    latitude: 7.8802
+    longitude: 98.4171
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: similan-islands
+    location: "Similan Islands"
+    country: "Thailand"
+    latitude: 8.5816
+    longitude: 97.6545
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: komodo
+    location: "Komodo Islands"
+    country: "Indonesia"
+    latitude: -8.5433
+    longitude: 119.4894
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: nusa-penida
+    location: "Nusa Penida, Bali"
+    country: "Indonesia"
+    latitude: -8.7278
+    longitude: 115.5444
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: anilao
+    location: "Anilao, Batangas"
+    country: "Philippines"
+    latitude: 13.759
+    longitude: 120.9284
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: puerto-galera-sabang
+    location: "Puerto Galera (Sabang Beach)"
+    country: "Philippines"
+    latitude: 13.5203
+    longitude: 120.976
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: verde-island
+    location: "Verde Island"
+    country: "Philippines"
+    latitude: 13.5497
+    longitude: 121.0708
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: gili-air
+    location: "Gili Air"
+    country: "Indonesia"
+    latitude: -8.359
+    longitude: 116.0813
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: lembeh
+    location: "Lembeh"
+    country: "Indonesia"
+    latitude: 1.4451
+    longitude: 125.2501
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: hvar
+    location: "Hvar"
+    country: "Croatia"
+    latitude: 43.1734
+    longitude: 16.7833
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: mactan
+    location: "Mactan, Cebu"
+    country: "Philippines"
+    latitude: 10.292
+    longitude: 123.9734
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: moalboal
+    location: "Moalboal, Cebu"
+    country: "Philippines"
+    latitude: 9.9376
+    longitude: 123.3928
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
+
+  - id: bohol
+    location: "Bohol"
+    country: "Philippines"
+    latitude: 9.9
+    longitude: 124.2
+    dives: null
+    favourite_site: ""
+    highlights: []
+    comments: ""
