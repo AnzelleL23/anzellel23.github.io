@@ -5,3 +5,8 @@ collections:
     date: "2026-10-31"
     url: "https://www.dropbox.com/scl/fi/b262lgmxubbmpw06olen7/2026_10_quiz.pdf?rlkey=h89r4lf54wwgu0rrrmpjt1wa2&st=hifqqyf9&dl=0"
     description: "20 questions general knowledge."
+    
+  - title: "Trivia Mar-Jun 2026"
+    date: "2026-06-30"
+    url: "https://www.dropbox.com/scl/fi/l8byqnaztwwz9odwa0yd3/2026_06_quiz.pdf?rlkey=1gu4l5vi70govtkh1v9ct879k&st=25a86khn&dl=0"
+    description: "10 questions movies."
