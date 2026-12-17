@@ -51,7 +51,7 @@ permalink: /misc/
     <section class="trivia-collections" aria-labelledby="trivia-collections-title">
       <h3 id="trivia-collections-title">Trivia collections</h3>
       <p>Every so often, I try to put together a PDF of things that I've learn about recently, along with some good ones that I've stumbled across again. 
-        Although I doubt any of these are University Challenge difficulty, I hope that you will still have some fun and learn something new from these quizzes.</p>
+        Although I doubt any of these are University Challenge difficulty, I hope that you will still have some fun and learn something new from these quizzes. You may find the latest quiz below.</p>
       {% assign shared_pdfs = site.data.trivia_collections.collections | where_exp: 'pdf', 'pdf.url != nil' | where_exp: 'pdf', "pdf.url != ''" | where_exp: 'pdf', 'pdf.title != nil' | where_exp: 'pdf', "pdf.title != ''" | sort: 'date' | reverse %}
       {% if shared_pdfs.size > 0 %}
       <ul class="trivia-collections__list">
