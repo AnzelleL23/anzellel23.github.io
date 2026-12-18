@@ -1663,13 +1663,6 @@
   answer: "Woodwind"
   explanation: "Instrument families depend on how sound is produced, not just the material. A saxophone uses a reed."
 
-- id: mus_harp
-  category: Music
-  question: "How are the strings of a concert harp normally sounded?"
-  options: ["Blowing air over them", "Striking with drumsticks", "Bowing", "Plucking"]
-  answer: "Plucking"
-  explanation: "The player plucks the strings with the fingers. A concert pedal harp uses pedals to change the pitches available."
-
 - id: mus_glockenspiel
   category: Music
   question: "The bars of a glockenspiel are usually made of what?"
